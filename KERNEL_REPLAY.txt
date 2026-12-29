@@ -1,0 +1,7 @@
+Identical generated declaration TwoPoint.err.eq_1 also in TwoPoint.Shells
+Identical generated declaration TwoPoint.Sample.eig.eq_1 also in TwoPoint.ColumnEvent
+Identical generated declaration TwoPoint.err.eq_1 also in TwoPoint.RoundMoments
+Identical generated declaration TwoPoint.dualRow.eq_1 also in TwoPoint.DoubleFrame
+Read 3133 entries from 286 modules.
+Replaying 3129 distinct names in the Mathlib environment.
+Kernel replay PASS

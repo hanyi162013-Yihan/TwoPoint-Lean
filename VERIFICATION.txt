@@ -1,0 +1,666 @@
+Pinned plausible dfa4f38190d07c37e315953e08b90fe2d95b3c24
+Pinned LeanSearchClient d6b4c7be5be75ec4917c873ac50c756dc1436372
+Pinned importGraph a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93
+Pinned proofwidgets df72b022e558978a1c50264cfc4d7fec86fa8e04
+Pinned aesop 4a174c490d8707121c4a9290800489f105d85e07
+Pinned Qq dce0ad79c486cb1fb504af04f953c3466b0c6db8
+Pinned batteries 66e469188fe07963e5cf666c7d4433f45b8131c5
+Pinned Cli c24fe6078c630e89b489bffe59b3e20ac30d12c8
+Pinned mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Checked TwoPoint.Model
+Checked TwoPoint.Torus
+Checked TwoPoint.EntryMGF
+Checked TwoPoint.Krylov
+Checked TwoPoint.Counts
+Checked TwoPoint.Errors
+Checked TwoPoint.Arithmetic
+Checked TwoPoint.Nets
+Checked TwoPoint.Frequency
+Checked TwoPoint.Decoupling
+Checked TwoPoint.Box
+Checked TwoPoint.Entropy
+Checked TwoPoint.LinearTail
+Checked TwoPoint.Deletion
+Checked TwoPoint.Cells
+Checked TwoPoint.NormBound
+Checked TwoPoint.SquareTail
+Checked TwoPoint.Widths
+Checked TwoPoint.Iteration
+Checked TwoPoint.Conditional
+Checked TwoPoint.Trace
+Checked TwoPoint.Holder
+Checked TwoPoint.Macroscopic
+Checked TwoPoint.Intervals
+Checked TwoPoint.Gaussian
+Checked TwoPoint.Averaging
+Checked TwoPoint.SquareMGF
+Checked TwoPoint.Principal
+Checked TwoPoint.LocalLaw
+Checked TwoPoint.Translation
+Checked TwoPoint.SmallBall
+Checked TwoPoint.Rectangular
+Checked TwoPoint.LatticeWeight
+Checked TwoPoint.Rows
+Checked TwoPoint.LatticeBall
+Checked TwoPoint.BlockLaw
+Checked TwoPoint.Cancellation
+Checked TwoPoint.Shells
+Checked TwoPoint.Annulus
+Checked TwoPoint.SymmetricRows
+Checked TwoPoint.Characteristic
+Checked TwoPoint.Blocks
+Checked TwoPoint.FrequencyIntegral
+Checked TwoPoint.FirstDistance
+Checked TwoPoint.Frames
+Checked TwoPoint.Dilation
+Checked TwoPoint.LazyLaw
+Checked TwoPoint.Powers
+Checked TwoPoint.LightBlock
+Checked TwoPoint.RegularDecay
+Checked TwoPoint.Seeds
+Checked TwoPoint.Cut
+Checked TwoPoint.VariableNet
+Checked TwoPoint.Esseen
+Checked TwoPoint.ThreeBlocks
+Checked TwoPoint.Smoothing
+Checked TwoPoint.SparseNet
+Checked TwoPoint.Exposed
+Checked TwoPoint.LinearBall
+Checked TwoPoint.Residual
+Checked TwoPoint.TorusModes
+Checked TwoPoint.JointBall
+Checked TwoPoint.CubeLaw
+Checked TwoPoint.SecondDistance
+Checked TwoPoint.Cover
+Checked TwoPoint.LaplaceBall
+Checked TwoPoint.UniformResidual
+Checked TwoPoint.Bulk
+Checked TwoPoint.ThreeColumns
+Checked TwoPoint.DiffuseBall
+Checked TwoPoint.Full
+Checked TwoPoint.Singular
+Checked TwoPoint.SpanMaps
+Checked TwoPoint.Main
+Checked TwoPoint.Like
+Checked TwoPoint.SparseTest
+Checked TwoPoint.Interior
+Checked TwoPoint.TailCells
+Checked TwoPoint.ProbeNet
+Checked TwoPoint.TailPartition
+Checked TwoPoint.SupportBound
+Checked TwoPoint.TailSum
+Checked TwoPoint.Incompressible
+Checked TwoPoint.TruncatedPrice
+Checked TwoPoint.SmallScales
+Checked TwoPoint.RestrictedDecay
+Checked TwoPoint.TruncatedMoment
+Checked TwoPoint.MinorSpectral
+Checked TwoPoint.ProductShells
+Checked TwoPoint.ProductTail
+Checked TwoPoint.Resolvent
+Checked TwoPoint.MinorEvent
+Checked TwoPoint.MinorBound
+Checked TwoPoint.SingleDeletion
+Checked TwoPoint.MinorWitness
+Checked TwoPoint.SpreadRows
+Checked TwoPoint.ArithmeticLike
+Checked TwoPoint.Reduction
+Checked TwoPoint.OpenViolation
+Checked TwoPoint.Original
+Checked TwoPoint.SpanBorel
+Checked TwoPoint.LeastShift
+Checked TwoPoint.Exchange
+Checked TwoPoint.OrderedRoots
+Checked TwoPoint.Mask
+Checked TwoPoint.SpectralBorel
+Checked TwoPoint.ForcingUpper
+Checked TwoPoint.MaskTails
+Checked TwoPoint.RoundLaw
+Checked TwoPoint.AuxiliaryEvent
+Checked TwoPoint.RoundMoments
+Checked TwoPoint.GoodMinors
+Checked TwoPoint.RoundOperator
+Checked TwoPoint.Shuffle
+Checked TwoPoint.TiltMoments
+Checked TwoPoint.TiltedPhase
+Checked TwoPoint.ColumnPhase
+Checked TwoPoint.AveragePhase
+Checked TwoPoint.DiffuseRows
+Checked TwoPoint.PhaseKernel
+Checked TwoPoint.PointwisePhase
+Checked TwoPoint.Reserve
+Checked TwoPoint.WeightedColumn
+Checked TwoPoint.DelocalizationCost
+Checked TwoPoint.ResponseRange
+Checked TwoPoint.DelocalizationNet
+Checked TwoPoint.PhaseBox
+Checked TwoPoint.WeightedTests
+Checked TwoPoint.PoleDistance
+Checked TwoPoint.DiagonalDeletion
+Checked TwoPoint.ActualTests
+Checked TwoPoint.DistanceBorel
+Checked TwoPoint.ColumnEvent
+Checked TwoPoint.CommonDeletion
+Checked TwoPoint.SpectralWidths
+Checked TwoPoint.WidthAverage
+Checked TwoPoint.FixedCost
+Checked TwoPoint.ColumnCost
+Checked TwoPoint.BesselStep
+Checked TwoPoint.DampingStep
+Checked TwoPoint.QuadraticStep
+Checked TwoPoint.BesselDamping
+Checked TwoPoint.QuadraticWeight
+Checked TwoPoint.LazyMoments
+Checked TwoPoint.QuadraticIntegral
+Checked TwoPoint.LazySquare
+Checked TwoPoint.Projection
+Checked TwoPoint.QuadraticMGF
+Checked TwoPoint.GaussianPhase
+Checked TwoPoint.GaussianNorm
+Checked TwoPoint.Rademacher
+Checked TwoPoint.SpectralForm
+Checked TwoPoint.TranslatedDistance
+Checked TwoPoint.CutBasis
+Checked TwoPoint.KernelDecay
+Checked TwoPoint.PhaseBound
+Checked TwoPoint.HansonWright
+Checked TwoPoint.TranslationBound
+Checked TwoPoint.KernelAxis
+Checked TwoPoint.MacroDirections
+Checked TwoPoint.MixPhase
+Checked TwoPoint.Green
+Checked TwoPoint.KernelTail
+Checked TwoPoint.Arrow
+Checked TwoPoint.DualBudget
+Checked TwoPoint.KernelBoxes
+Checked TwoPoint.TraceChange
+Checked TwoPoint.DampedCosine
+Checked TwoPoint.ColumnParameters
+Checked TwoPoint.MinorArrow
+Checked TwoPoint.JointProjection
+Checked TwoPoint.ConditionalBound
+Checked TwoPoint.SchurFormula
+Checked TwoPoint.ProjectionSmallBall
+Checked TwoPoint.BoundedColumn
+Checked TwoPoint.GreenSystem
+Checked TwoPoint.RoundImage
+Checked TwoPoint.LinearTests
+Checked TwoPoint.GreenBorel
+Checked TwoPoint.FramePerturbation
+Checked TwoPoint.RectangleHS
+Checked TwoPoint.LinearPair
+Checked TwoPoint.GridTests
+Checked TwoPoint.DiagonalTail
+Checked TwoPoint.LinearSelection
+Checked TwoPoint.GridDetection
+Checked TwoPoint.MinorFluctuation
+Checked TwoPoint.FiberResidual
+Checked TwoPoint.SmallSingular
+Checked TwoPoint.RowError
+Checked TwoPoint.ColumnSetup
+Checked TwoPoint.HigherSteps
+Checked TwoPoint.RightSingular
+Checked TwoPoint.MinorWindow
+Checked TwoPoint.ExceptionalMass
+Checked TwoPoint.GaussianGram
+Checked TwoPoint.RectangleBound
+Checked TwoPoint.GoodColumn
+Checked TwoPoint.GaussianDeficit
+Checked TwoPoint.LargeDiagonal
+Checked TwoPoint.BoundedTest
+Checked TwoPoint.DeficitAverage
+Checked TwoPoint.ReturnTest
+Checked TwoPoint.BoundedSeed
+Checked TwoPoint.DoubleLaw
+Checked TwoPoint.ReturnNet
+Checked TwoPoint.BoundedPairTest
+Checked TwoPoint.DoubleFrame
+Checked TwoPoint.RegularFrame
+Checked TwoPoint.BoundedEqual
+Checked TwoPoint.FrameWeight
+Checked TwoPoint.TorusIntegral
+Checked TwoPoint.DirectionRows
+Checked TwoPoint.FrameSquare
+Checked TwoPoint.GoodFrame
+Checked TwoPoint.RowSelection
+Checked TwoPoint.FrameMoment
+Checked TwoPoint.Delocalization
+Checked TwoPoint.RowAverage
+Checked TwoPoint.RawFrame
+Checked TwoPoint.Price
+Checked TwoPoint.HeightFailure
+Checked TwoPoint.ProductLower
+Checked TwoPoint.PriceAverage
+Checked TwoPoint.SecondMoment
+Checked TwoPoint.CubeMass
+Checked TwoPoint.MinorStep
+Checked TwoPoint.Descent
+Checked TwoPoint.CubeLinear
+Checked TwoPoint.RetainHalf
+Checked TwoPoint.StepTransfer
+Checked TwoPoint.FramePenalty
+Checked TwoPoint.SemicircleRoot
+Checked TwoPoint.BoundedResults
+Checked TwoPoint.FrameMove
+Checked TwoPoint.FrameFourier
+Checked TwoPoint.BulkWidth
+Checked TwoPoint.CubeWeight
+Checked TwoPoint.CrossCharacteristic
+Checked TwoPoint.BulkDecay
+Checked TwoPoint.CubeGeometry
+Checked TwoPoint.ComplexDescent
+Checked TwoPoint.ScaleMoment
+Checked TwoPoint.SplitFrame
+Checked TwoPoint.RetainedCube
+Checked TwoPoint.CountWindows
+Checked TwoPoint.CrossAction
+Checked TwoPoint.SpanBasis
+Checked TwoPoint.FramePacking
+Checked TwoPoint.CrossPhase
+Checked TwoPoint.StartingScale
+Checked TwoPoint.PackingCost
+Checked TwoPoint.FrameComparison
+Checked TwoPoint.BulkCharges
+Checked TwoPoint.FrameCover
+Checked TwoPoint.FrameEquation
+Checked TwoPoint.BulkPrices
+Checked TwoPoint.LocalCounts
+Checked TwoPoint.ParameterCover
+Checked TwoPoint.BulkTest
+Checked TwoPoint.LocalSemicircle
+Checked TwoPoint.NetEquation
+Checked TwoPoint.BulkSeed
+Checked TwoPoint.LevelTest
+Checked TwoPoint.StructuralReduction
+Checked TwoPoint.ConcentrationLevel
+Checked TwoPoint.FromArithmetic
+Checked TwoPoint.LargeLevel
+Checked TwoPoint.LatticeDirection
+Checked TwoPoint.FrameCode
+Checked TwoPoint.CodeSize
+Checked TwoPoint.GridCover
+Checked TwoPoint.SmallLevel
+Checked TwoPoint.CountingPlan
+Checked TwoPoint.CountLevels
+Checked TwoPoint.GridFailure
+Checked TwoPoint.SpanWitness
+Checked TwoPoint.ArithmeticProof
+Checked TwoPoint.MainTheorems
+Checked TwoPoint.Intermediate
+Checked TwoPoint.Transfer
+Checked TwoPoint.GapMinimum
+Checked TwoPoint.DirectSimplicity
+Checked TwoPoint.Consequences
+Checked TwoPoint.Bernoulli
+Checked TwoPoint
+Audited 3133 declarations, including generated declarations, in 286 modules.
+'TwoPoint.from_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.full_from_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.from_columns {B : ℝ} (I : TwoPoint.ColumnInputs B) : TwoPoint.Results B
+TwoPoint.full_from_tests {B K : ℝ} (hK : 0 ≤ K) (N : TwoPoint.NormBound B K) (L : TwoPoint.LikeBound B)
+  (O : TwoPoint.SeedTests B K 1) (O' : TwoPoint.SeedTests B (K + 1) 1) (T : TwoPoint.EqualTests B K (K + 1)) :
+  TwoPoint.FullGap B ∧ TwoPoint.Simplicity B
+'TwoPoint.gap_iff_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.weighted_decoupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.frequency_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.random_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.gaussian_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.full_from_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.full_from_columns {B : ℝ} (L : TwoPoint.Theorem31 B (2 * TwoPoint.threshold B))
+  (O : TwoPoint.SeedTests B (2 * TwoPoint.threshold B) 1) (O' : TwoPoint.SeedTests B (2 * TwoPoint.threshold B + 1) 1)
+  (T : TwoPoint.EqualTests B (2 * TwoPoint.threshold B) (2 * TwoPoint.threshold B + 1)) :
+  TwoPoint.FullGap B ∧ TwoPoint.Simplicity B
+'TwoPoint.Paper.from_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.macro_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.lemma92' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.frequency_integral_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.lemma93' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.lemma94_rectangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.lemma94_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.stable_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.lemma101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.uniform_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.lemma102' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.lemma102 (B K : ℝ) (hK : 0 ≤ K) :
+  ∃ δ η a M,
+    0 < δ ∧
+      0 < η ∧
+        0 < a ∧
+          0 < M ∧
+            TwoPoint.Bound B fun s p z =>
+              ∃ w,
+                ‖w‖ = 1 ∧
+                  p =
+                      s.μ.real
+                        {ω |
+                          ¬(TwoPoint.Spread (s.normalized ω) w K δ η ∧
+                              TwoPoint.SpansBounded (s.normalized ω) w K a M)} ∧
+                    z = 0
+'TwoPoint.EntryLaw.common_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.EntryLaw.vector_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.EntryLaw.lazy_torus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.linear_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.joint_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.linear_laplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.restricted_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.small_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.deletion_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.minorEvent_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.row_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.like_of_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.like_of_arithmetic {B : ℝ} (H : TwoPoint.Theorem31 B (2 * TwoPoint.threshold B)) : TwoPoint.LikeBound B
+'TwoPoint.Sample.span_bad_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.exchange_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.EntryLaw.forcing_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.mask_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.EntryLaw.forcing_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.EntryLaw.forcing_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.lemma32' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.lemma32 {B K : ℝ} (hK : 2 * TwoPoint.threshold B ≤ K) (h : TwoPoint.Theorem31 B K) :
+  ∃ p q C c,
+    0 < q ∧
+      q ≤ p.μ ∧
+        q < 1 / 4 ∧
+          1 ≤ C ∧ 0 < c ∧ ∀ (s : TwoPoint.Sample B), s.μ.real {ω | ¬s.goodMinor p K q C c ω} ≤ C * TwoPoint.err c s.N
+'TwoPoint.column_decoupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.averaged_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.phase_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.lemma33_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.lemma33_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Sample.lemma33_two {B K q C c A D u t : ℝ} {p : TwoPoint.Tolerances} (s : TwoPoint.Sample B) (ω : s.Ω)
+  (hg : s.goodMinor p K q C c ω) (hq : 0 < q) (hq' : q ≤ 1) (hμ : q ≤ p.μ) (hC : 0 ≤ C)
+  (hroom : TwoPoint.frequencyRoom B p s.N) {v : TwoPoint.Vec s.n} (hv : ‖v‖ ≤ 1) {R T : TwoPoint.Operator s.n}
+  (hR : TwoPoint.ResponseOp (s.normalized ω) K A R) (hT : TwoPoint.ResponseOp (s.normalized ω) K D T) (a b : ℝ)
+  (hu : 0 < u) (ht : 0 < t) (hu' : A * TwoPoint.err (p.b / 2) s.N ≤ u) (ht' : D * TwoPoint.err (p.b / 2) s.N ≤ t) :
+  ∫ (x : Fin s.n → ℝ) in TwoPoint.test R a u ∩ TwoPoint.test T b t, TwoPoint.weight v x ∂s.law.cols s.n ≤
+    (256 * TwoPoint.tiltBound B * u * t *
+        ∫ (θ : ℝ × ℝ) in TwoPoint.phaseBand u ×ˢ TwoPoint.phaseBand t,
+          TwoPoint.kernelF s.law q (TwoPoint.columnRate B p) (θ.1 • R + θ.2 • T) ^ (3 / 8)) +
+      4 * TwoPoint.phaseCost B C * TwoPoint.err (TwoPoint.phaseRate B c p) s.N
+'TwoPoint.Sample.resolvent_opNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.resolvent_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.deletedData_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.test_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.test_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.distance_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.pair_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.column_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.column_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.kernel_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.kernel_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.macro_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.boxes_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.boxes_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.bounded_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.bounded_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Sample.bounded_two {A K B l r δ ε : ℝ} (P : TwoPoint.ColumnParameters) (s : TwoPoint.Sample B) (ω : s.Ω)
+  (hg : s.ready ω P K) (h : s.Macro A ω) (hA : 0 < A) (hK : 0 < K) (a : ℝ) (hl : |√s.N * l| ≤ K * s.N)
+  (hr : |√s.N * r| ≤ K * s.N) (hne : √s.N * l ≠ √s.N * r) (ho : s.offSpectrum ω (√s.N * l))
+  (ho' : s.offSpectrum ω (√s.N * r)) (hδ : TwoPoint.err (P.p.b / 2) s.N ≤ δ) (hε : TwoPoint.err (P.p.b / 2) s.N ≤ ε) :
+  (s.law.cols s.n).real (s.quadraticEvent ω l P.b δ a ∩ s.quadraticEvent ω r P.b ε a) ≤
+    P.cost B (TwoPoint.macroRateTwo B P.q P.p A K) 2 *
+      ((TwoPoint.sep (√s.N * l) (√s.N * r))⁻¹ ^ 2 * (s.N ^ 5 * δ * ε) *
+          (s.poleScale ω (√s.N * l) * s.poleScale ω (√s.N * r)) ^ (7 / 8) +
+        TwoPoint.err (P.rate B (TwoPoint.macroRateTwo B P.q P.p A K)) s.N)
+'TwoPoint.Sample.linear_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.fiber_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.ColumnSetup.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.ColumnSetup.equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.full_from_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Paper.full_from_structure {B : ℝ} (D : TwoPoint.Lemma21 B)
+  (H : TwoPoint.Theorem31 B (2 * TwoPoint.threshold B + 2)) : TwoPoint.Paper.fullGaps B ∧ TwoPoint.Simplicity B
+'TwoPoint.diffuse_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.diffuse_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.lemma21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.full_from_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Prices.averaged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.ArithmeticInput.paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.bulk_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.lemma21 (B : ℝ) : TwoPoint.Lemma21 B
+TwoPoint.Paper.full_from_arithmetic {B : ℝ} (H : TwoPoint.Theorem31 B (2 * TwoPoint.threshold B + 2)) :
+  TwoPoint.Paper.fullGaps B ∧ TwoPoint.Simplicity B
+TwoPoint.ArithmeticInput.paper {B : ℝ} (H : TwoPoint.ArithmeticInput B) :
+  (∀ (L : ℝ), 0 < L → TwoPoint.Paper.oneEstimate B L 38) ∧
+    (∀ (L : ℝ), 0 < L → TwoPoint.Paper.pairEstimate B L 74 74) ∧ TwoPoint.Paper.fullGaps B ∧ TwoPoint.Simplicity B
+'TwoPoint.WindowCounts.starting_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.BulkCharges.prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.BulkCharges.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.ArithmeticInput.columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.from_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.EntryLaw.square_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.RealForm.quad_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.RealForm.quad_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Paper.from_structure {B : ℝ} (H : TwoPoint.ArithmeticInput B) (F : TwoPoint.LocalCounts B) :
+  TwoPoint.Paper.Statements B
+'TwoPoint.hanson_wright' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.trace_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.diag_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.form_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.row_error_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Interior.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.first_failure_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.lemma41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.lemma41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.from_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.translated_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.lemma111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.EntryLaw.projection_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Paper.lemma41 (B : ℝ) {κ : ℝ} (hκ : 0 < κ) (hκ' : κ < 2) :
+  ∃ η₀ c C,
+    0 < η₀ ∧
+      0 < c ∧
+        1 ≤ C ∧
+          ∀ (s : TwoPoint.Sample B) (E η : ℝ),
+            |E| ≤ 2 - κ →
+              C / s.N ≤ η →
+                η ≤ η₀ →
+                  s.μ.real
+                      {ω |
+                        ¬(c * s.N * η ≤ ↑(TwoPoint.Paper.normalizedCount s ω E η) ∧
+                            ↑(TwoPoint.Paper.normalizedCount s ω E η) ≤ C * s.N * η)} ≤
+                    C * TwoPoint.err c (s.N * η)
+TwoPoint.Paper.from_arithmetic {B : ℝ} (H : TwoPoint.ArithmeticInput B) : TwoPoint.Paper.Statements B
+'TwoPoint.theorem112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.joint_projection_small_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.proposition113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.RectangleControl.singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.gaussian_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.RectangleControl.deficit_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.proposition113 (B : ℝ) :
+  ∃ C s α,
+    0 < C ∧
+      0 < s ∧
+        0 < α ∧
+          (∀ (ν : TwoPoint.EntryLaw B) (l n : ℕ),
+              (TwoPoint.LazyMatrix ν l n).real {P | C * ↑l * ↑n < TwoPoint.hsEnergy P} ≤ TwoPoint.err 1 (↑l * ↑n)) ∧
+            ∀ (ν : TwoPoint.EntryLaw B) (l n k p : ℕ),
+              ↑n ≤ α * ↑l →
+                k ≤ n →
+                  ∀ (Y : Fin n → TwoPoint.Vec p) (Q : Fin l → TwoPoint.Vec p) (t M : ℝ),
+                    TwoPoint.TorusBudget B Y t M →
+                      ∫ (X : Fin l → Fin n → ℝ),
+                          (TwoPoint.RectEvent C s l n k).indicator (fun X => Real.exp (-TwoPoint.rowLoss Y Q t X))
+                            X ∂TwoPoint.LazyMatrix ν l n ≤
+                        Real.exp (-TwoPoint.jointRate B * ↑l * ↑k / 2) * M ^ l
+'TwoPoint.frameWeight_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.RectangleControl.fixed_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.lemma123' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.RectangleControl.proposition124' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.lemma121' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.lemma122' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.RectangleControl.lemma125' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Sample.near_equation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.RectangleControl.upper_nets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.grid_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.CountingPlan.count_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.theorem31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.arithmetic_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.results' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.statements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.shifted_singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.least_eq_infDist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.atShift_eq_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.proposition11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.proposition11_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.theorem12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.corollary13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.theorem14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.corollary15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.corollary15_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.repeated_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.corollary15_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.corollary16' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.theorem31 (B K : ℝ) (hK : 0 ≤ K) : TwoPoint.Theorem31 B K
+TwoPoint.Paper.statements (B : ℝ) : TwoPoint.Paper.Statements B
+structure TwoPoint.Paper.Statements (B : ℝ) : Prop
+number of parameters: 1
+fields:
+  TwoPoint.Paper.Statements.oneBulk : ∀ (κ : ℝ), 0 < κ → κ < 2 → TwoPoint.Paper.oneEstimate B (2 - κ) 0
+  TwoPoint.Paper.Statements.oneBounded : ∀ (K : ℝ), 0 < K → TwoPoint.Paper.oneEstimate B K 38
+  TwoPoint.Paper.Statements.twoBulk : ∀ (κ : ℝ), 0 < κ → κ < 2 → TwoPoint.Paper.pairEstimate B (2 - κ) 0 36
+  TwoPoint.Paper.Statements.separated : ∀ (κ Δ : ℝ), 0 < κ → κ < 2 → 0 < Δ → TwoPoint.Paper.mesoscopic B (2 - κ) Δ
+  TwoPoint.Paper.Statements.twoBounded : ∀ (K : ℝ), 0 < K → TwoPoint.Paper.pairEstimate B K 74 74
+  TwoPoint.Paper.Statements.gaps : ∀ (κ a : ℝ), 0 < κ → κ < 2 → 0 < a → TwoPoint.Paper.bulkGaps B (2 - κ) a
+  TwoPoint.Paper.Statements.full : TwoPoint.Paper.fullGaps B
+  TwoPoint.Paper.Statements.simple : TwoPoint.Simplicity B
+  TwoPoint.Paper.Statements.affine : ∀ (κ Δ A : ℝ),
+      0 < κ → κ < 2 → 0 < Δ → 0 ≤ A → TwoPoint.Paper.affineEstimate B (2 - κ) Δ A
+constructor:
+  TwoPoint.Paper.Statements.mk {B : ℝ} (oneBulk : ∀ (κ : ℝ), 0 < κ → κ < 2 → TwoPoint.Paper.oneEstimate B (2 - κ) 0)
+    (oneBounded : ∀ (K : ℝ), 0 < K → TwoPoint.Paper.oneEstimate B K 38)
+    (twoBulk : ∀ (κ : ℝ), 0 < κ → κ < 2 → TwoPoint.Paper.pairEstimate B (2 - κ) 0 36)
+    (separated : ∀ (κ Δ : ℝ), 0 < κ → κ < 2 → 0 < Δ → TwoPoint.Paper.mesoscopic B (2 - κ) Δ)
+    (twoBounded : ∀ (K : ℝ), 0 < K → TwoPoint.Paper.pairEstimate B K 74 74)
+    (gaps : ∀ (κ a : ℝ), 0 < κ → κ < 2 → 0 < a → TwoPoint.Paper.bulkGaps B (2 - κ) a) (full : TwoPoint.Paper.fullGaps B)
+    (simple : TwoPoint.Simplicity B)
+    (affine : ∀ (κ Δ A : ℝ), 0 < κ → κ < 2 → 0 < Δ → 0 ≤ A → TwoPoint.Paper.affineEstimate B (2 - κ) Δ A) :
+    TwoPoint.Paper.Statements B
+TwoPoint.Paper.theorem12 (B : ℝ) {κ : ℝ} (hκ : 0 < κ) (hk : κ < 2) :
+  ∃ C,
+    1 ≤ C ∧
+      ∃ c,
+        0 < c ∧
+          ∀ (s : TwoPoint.Sample B) (a b t u : ℝ),
+            |a| ≤ (2 - κ) * √s.N →
+              |b| ≤ (2 - κ) * √s.N →
+                a ≠ b →
+                  0 ≤ t →
+                    0 ≤ u →
+                      s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t ∧ TwoPoint.Paper.d s ω b ≤ u} ≤
+                        C * (min 1 (√s.N * |a - b|))⁻¹ ^ 36 * t * u + C * Real.exp (-c * s.N)
+TwoPoint.Paper.corollary15_simple (B : ℝ) :
+  ∃ C,
+    1 ≤ C ∧
+      ∃ c,
+        0 < c ∧
+          ∀ (s : TwoPoint.Sample B),
+            s.μ.real {ω | ∃ i j, i ≠ j ∧ TwoPoint.Paper.singular s ω i = TwoPoint.Paper.singular s ω j} ≤
+              C * Real.exp (-c * s.N)
+'TwoPoint.measurable_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.measurable_singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.measurable_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.measurable_gapEvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.measurable_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.measurable_repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.transfer_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.transfer_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.upper_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.local_semicircle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.lemma21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.theorem31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.lemma32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.proposition61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.proposition61_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.proposition62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.lemma81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.gapMin_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.gapMin_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.gapMin_bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.gapMin_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.one_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.separated_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.stretched_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.moving_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.moving_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Truncation.lemma71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Truncation.lemma72' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.draw_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.iid_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.bernoulli_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.direct_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.direct_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Paper.direct_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Paper.local_semicircle (B : ℝ) {κ ε : ℝ} (hκ : 0 < κ) (hk : κ < 2) (hε : 0 < ε) :
+  ∃ C,
+    1 ≤ C ∧
+      ∃ c,
+        0 < c ∧
+          ∀ (s : TwoPoint.Sample B) (E v : ℝ),
+            |E| ≤ 2 - κ →
+              C / s.N ≤ v →
+                v ≤ 1 →
+                  s.μ.real
+                      {ω |
+                        ε <
+                          ‖TwoPoint.Paper.stieltjes s ω (↑E + ↑v * Complex.I) -
+                              TwoPoint.semicircle (↑E + ↑v * Complex.I)‖} ≤
+                    C * Real.exp (-c * (s.N * v))
+TwoPoint.Paper.gapMin_full (B : ℝ) :
+  ∃ C,
+    1 ≤ C ∧
+      ∃ c,
+        0 < c ∧
+          ∀ (s : TwoPoint.Sample B) (ε : ℝ),
+            0 ≤ ε →
+              s.μ.real {ω | TwoPoint.Paper.gapMin s ω (Set.Ici 0) ≤ ↑(ε * s.N ^ (-3 / 2))} ≤
+                C * s.N ^ (18 / 5) * ε ^ (4 / 285) + C * Real.exp (-c * s.N)
+TwoPoint.Paper.iid_pair.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (B : ℝ) {κ Δ : ℝ} (hκ : 0 < κ) (hk : κ < 2)
+  (hΔ : 0 < Δ) :
+  ∃ C,
+    1 ≤ C ∧
+      ∃ c,
+        0 < c ∧
+          ∀ (s : TwoPoint.Sample B) (P : MeasureTheory.Measure Ω) (X : s.Upper → Ω → ℝ),
+            ProbabilityTheory.iIndepFun X P →
+              (∀ (i : s.Upper), ProbabilityTheory.HasLaw (X i) s.law.μ P) →
+                ∀ (a b t u : ℝ),
+                  |a| ≤ (2 - κ) * √s.N →
+                    |b| ≤ (2 - κ) * √s.N →
+                      Δ / √s.N ≤ |a - b| →
+                        0 ≤ t →
+                          0 ≤ u →
+                            P.real
+                                {ω |
+                                  TwoPoint.Paper.d s (TwoPoint.Paper.draw X ω) a ≤ t ∧
+                                    TwoPoint.Paper.d s (TwoPoint.Paper.draw X ω) b ≤ u} ≤
+                              C * t * u + C * Real.exp (-c * s.N)
+TwoPoint.Paper.bernoulli_simple.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] :
+  ∃ C,
+    1 ≤ C ∧
+      ∃ c,
+        0 < c ∧
+          ∀ (n : ℕ) (hn : 0 < n) (P : MeasureTheory.Measure Ω) (X : (TwoPoint.Paper.signs n hn).Upper → Ω → ℝ),
+            ProbabilityTheory.iIndepFun X P →
+              (∀ (i : (TwoPoint.Paper.signs n hn).Upper), ProbabilityTheory.HasLaw (X i) TwoPoint.signMeasure P) →
+                P.real
+                    {ω |
+                      ∃ i j,
+                        i ≠ j ∧
+                          TwoPoint.Paper.singular (TwoPoint.Paper.signs n hn) (TwoPoint.Paper.draw X ω) i =
+                            TwoPoint.Paper.singular (TwoPoint.Paper.signs n hn) (TwoPoint.Paper.draw X ω) j} ≤
+                  C * Real.exp (-c * ↑n)
+TwoPoint.Paper.direct_simple (B : ℝ) :
+  ∃ C,
+    1 ≤ C ∧
+      ∃ c,
+        0 < c ∧
+          ∀ (s : TwoPoint.Sample B),
+            s.μ.real {ω | ∃ i j, i ≠ j ∧ TwoPoint.Paper.singular s ω i = TwoPoint.Paper.singular s ω j} ≤
+              C * Real.exp (-c * s.N)
+Direct gap and simplicity proofs use Theorem 3.1 and Lemma 2.1. No reference to Lemma 4.1, (4.2) or the bootstrap.
+Source SHA-256 b8222571f2a52680a605454cffc0687aca1d4b938505a272cd23b2f06dcad4b1
+PASS
