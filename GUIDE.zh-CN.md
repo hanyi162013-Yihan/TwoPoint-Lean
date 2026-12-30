@@ -1,4 +1,6 @@
-# TwoPoint 的 Lean 证明导读
+# TwoPoint 的 Lean 证明导读（12 月 26 日版）
+
+> 本文保留 12 月 26 日版的定理编号。12 月 30 日版请读[修订稿证明导读](REVISION.zh-CN.md)或打开[新版总定理](TwoPoint/UniformStatements.lean)。[离线索引](ProofGuide.html)同时收录两个版本。
 
 对应 Yi Han 的 *Repeated singular values of a random symmetric matrix and decoupled singular value estimates*，2026 年 12 月 26 日修订版。
 

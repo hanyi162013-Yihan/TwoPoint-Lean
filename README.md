@@ -1,69 +1,78 @@
 # TwoPoint in Lean 4
 
-This Lean 4 project proves the six main results of Yi Han's *Repeated singular values of a random symmetric matrix and decoupled singular value estimates*, revision of 26 December 2026. It uses Lean 4.35.0 and Mathlib v4.35.0.
+This repository proves all seven results in §1 of Yi Han's *Repeated singular values of a random symmetric matrix and decoupled singular value estimates*, **30 December 2026 revision**. The main entry point is [`TwoPoint.Uniform.statements`](TwoPoint/UniformStatements.lean). It takes the moment bound `B` and proves the result for all admissible entry laws and positive dimensions. The code uses Lean 4.35.0 and Mathlib v4.35.0.
 
-[中文导读](GUIDE.zh-CN.md) · [两条证明路线](ProofRoutes.zh-CN.md) · [Offline proof explorer](ProofGuide.html)
+[新版中文导读](REVISION.zh-CN.md) · [Proof map and scope](STATUS.md) · [Offline proof explorer](ProofGuide.html) · [Build and audit](VERIFICATION.txt) · [Kernel replay](KERNEL_REPLAY.txt)
 
-The main question is how often the spectrum of a random symmetric matrix meets two prescribed intervals at once. In the bulk, when the centers are separated by at least $\Delta/\sqrt n$, the bound for radii $t/\sqrt n$ and $u/\sqrt n$ is $Ctu + C e^{-cn}$. A separate argument bounds the probability of any repeated singular value by $C e^{-cn}$ across the full spectrum.
+## What changed
 
-## Main results
+The new estimates apply to **all real centers**. For closed intervals of radii $t/\sqrt n$ and $u/\sqrt n$, the chance of hitting the intervals with **different eigenvalue labels** is at most $Ctu+Ce^{-cn}$. This includes coincident intervals and repeated eigenvalues. Allowing the same label in both windows adds an overlap term $C\sqrt n\,|I_1\cap I_2|$. The [count identity](TwoPoint/Overlap.lean) isolates that term. The [gap bound](TwoPoint/UniformTheorems.lean) is linear in $\varepsilon$ at scale $\varepsilon n^{-3/2}$, across the entire spectrum.
 
-The theorem names below are in the `TwoPoint.Paper` namespace. The [model](TwoPoint/Model.lean) specifies the common entry law, including the moment condition (1.1).
+The six results of the 26 December revision remain available under [`TwoPoint.Paper`](TwoPoint/MainTheorems.lean). The two versions use different theorem numbering. In particular, the new Theorem 1.4 bounds factorial measures of arbitrary Borel sets. The previous Theorem 1.4 concerned bounded normalized shifts.
 
-| Paper | Result | Lean entry points |
+## Results in the revision
+
+The names in the table are in `TwoPoint.Uniform`. The [combined statement](TwoPoint/UniformStatements.lean) spells out the quantifiers, closed intervals, expected counts, overlap length and lower examples. Each result is also available separately.
+
+| Paper | Result | Lean |
 | --- | --- | --- |
-| Proposition 1.1 | One location | [`proposition11`, `proposition11_bounded`](TwoPoint/MainTheorems.lean#L12) |
-| Theorem 1.2 | Two bulk locations | [`theorem12`](TwoPoint/MainTheorems.lean#L32), [`separated_pair`](TwoPoint/Consequences.lean) |
-| Corollary 1.3 | Macroscopic and mesoscopic separation | [`corollary13`](TwoPoint/MainTheorems.lean#L44) |
-| Theorem 1.4 | Bounded normalized shifts | [`theorem14`](TwoPoint/MainTheorems.lean#L56) |
-| Corollary 1.5 | Gaps and simplicity | [`corollary15`](TwoPoint/MainTheorems.lean#L69), [`direct_gap`, `direct_simple`](TwoPoint/DirectSimplicity.lean#L13) |
-| Corollary 1.6 | Affine relations | [`corollary16`](TwoPoint/MainTheorems.lean#L117) |
+| Proposition 1.1 | One location and expected count | [`proposition11`](TwoPoint/UniformTheorems.lean#L12) |
+| Theorem 1.2 | Two locations, different labels, overlap and inverse separation | [`theorem12`](TwoPoint/UniformTheorems.lean#L18) |
+| Corollary 1.3 | Microscopic through macroscopic separation | [`corollary13`](TwoPoint/UniformTheorems.lean#L27) |
+| Theorem 1.4 | First and second factorial measures | [`theorem14`](TwoPoint/UniformTheorems.lean#L34) |
+| Corollary 1.5 | Full-spectrum gaps and simplicity | [`corollary15`, `corollary15_simple`](TwoPoint/UniformTheorems.lean#L44) |
+| Corollary 1.6 | Affine relations with bounded slope | [`corollary16`](TwoPoint/UniformTheorems.lean#L50) |
+| Proposition 1.7 | Lower examples in three regimes | [`proposition17`](TwoPoint/Sharpness.lean#L63) |
 
-The [clean build and axiom audit](VERIFICATION.txt) covers 286 modules. The [kernel replay](KERNEL_REPLAY.txt) checked 3,129 distinct project declarations. For a searchable index of the proofs and their dependencies, download [ProofGuide.html](ProofGuide.html) and open it locally in a browser. The source code is embedded in the file.
+For independent fair signs, [`Signs.bernoulli_obstruction`](TwoPoint/TripleKernel.lean) explains why an exponential remainder is necessary. In dimension $n\ge3$, the first three rows agree with probability $2^{1-2n}$. On that event zero occurs at least twice in the spectrum.
 
-## Where to start
+## Where to read the proofs
 
-* [MainTheorems](TwoPoint/MainTheorems.lean) gives the probability inequalities directly as `TwoPoint.Paper.proposition11` through `TwoPoint.Paper.corollary16`. Corollary 1.5 has separate bulk, full-spectrum and simplicity theorems.
-* [ArithmeticProof](TwoPoint/ArithmeticProof.lean) proves Theorem 3.1, discharges `ArithmeticInput`, and assembles the complete proof in `TwoPoint.Paper.statements (B : ℝ)`. Its type is [Statements](TwoPoint/Original.lean). The bounds hold uniformly over all [samples](TwoPoint/Model.lean) satisfying (1.1).
-* [DirectSimplicity](TwoPoint/DirectSimplicity.lean) proves (1.7) and simplicity via the bounded-window starting estimates. The dependency check in [Audit.lean](Audit.lean) verifies that this proof uses Lemma 2.1 and Theorem 3.1 and bypasses Lemma 4.1, the complex local law and the six-step iteration.
-* [LeastShift](TwoPoint/LeastShift.lean) proves the identity between the least singular value after a shift and the distance to the spectrum. [Singular](TwoPoint/Singular.lean) handles multiplicities and the adjacent gap event.
-* [Delocalization](TwoPoint/Delocalization.lean) proves Lemma 2.1 from the entry assumptions. [LocalCounts](TwoPoint/LocalCounts.lean) proves Lemma 4.1 via resolvents at two heights. Its statement in the original units is [Paper.lemma41](TwoPoint/FromArithmetic.lean).
-* [SpectralBorel](TwoPoint/SpectralBorel.lean) establishes measurability of the spectral events. [Transfer](TwoPoint/Transfer.lean) applies their probabilities to any independent upper triangle with this law. [Bernoulli](TwoPoint/Bernoulli.lean) includes the fair sign example.
-* [Intermediate](TwoPoint/Intermediate.lean) gives the statements for §§2, 3, 6 and 8. [LocalSemicircle](TwoPoint/LocalSemicircle.lean) proves (4.2) with arbitrary fixed positive accuracy. [TruncatedMoment](TwoPoint/TruncatedMoment.lean) and [ProductTail](TwoPoint/ProductTail.lean) prove Lemmas 7.1 and 7.2 separately from the main iteration.
-* [GapMinimum](TwoPoint/GapMinimum.lean) handles +∞ for an empty minimum and proves the zero-gap equivalence. [Consequences](TwoPoint/Consequences.lean) gives the interval, separated-pair, stretched-exponential and moving-endpoint versions.
-* [Section map](STATUS.md) records the proof strategy, intermediate reductions and differences from the paper. The development formalizes proofs of the results. Some intermediate estimates and arguments are replaced by alternatives. It does not transcribe the illustrations, historical comparisons or every intermediate display.
-* [Verification log](VERIFICATION.txt) records the clean build, Lean version, declaration audit and source digest.
+1. [Theorem 2.1](TwoPoint/Theorem21.lean) controls weighted restrictions of solution spans of arbitrary fixed order. [Proposition 3.2](TwoPoint/WeightedRestriction.lean) and the [joint estimate with translations](TwoPoint/JointFamily.lean) give the characteristic-function bounds.
+2. [Lemma 2.3](TwoPoint/Lemma23.lean) gives the conditional estimate in dimensions one and two, with a shared exceptional set. [SchurCoordinates](TwoPoint/SchurCoordinates.lean) identifies its quadratic forms with the spectral sums. The main proof needs only [one scale in dimension two](TwoPoint/RegularValues.lean).
+3. [UniformInput](TwoPoint/UniformInput.lean) proves the Fourier estimate and the disjoint-window estimate. [FactorialReduction](TwoPoint/FactorialReduction.lean) passes to arbitrary Borel sets. [RevisedResults](TwoPoint/RevisedResults.lean) shows how this gives the upper bounds. [UniformTheorems](TwoPoint/UniformTheorems.lean) supplies all the inputs.
+4. [SignGroups](TwoPoint/SignGroups.lean) and [TripleEvent](TwoPoint/TripleEvent.lean) count the independent sign choices. [UniformTransfer](TwoPoint/UniformTransfer.lean) and [Transfer](TwoPoint/Transfer.lean) give change-of-law identities for independent upper triangles.
 
-## Rebuild
+**Scope.** Several arguments differ from the paper. In §§4–5 a positive polynomial times a Gaussian replaces the smooth cutoff, with a different balance of volume growth and Fourier decay. In §6 a block resampling argument proves the geometric conclusion directly. The exact smooth-cutoff statements of Proposition 4.2 and Lemma 4.3 and the separate moment-convergence statement of Lemma 6.2 are not claimed as standalone theorems. [STATUS.md](STATUS.md) describes the alternatives. The formalization of §1 has no unproved analytic or probabilistic inputs.
 
-From this directory, with Lean and Lake installed through elan, run
+## Model and conventions
+
+[EntryLaw](TwoPoint/Model.lean) gives the common centered, variance-one entry distribution and the moment bounds in (1.1). The symmetric matrix uses an independent coordinate for each upper-triangular entry. Extra lower-triangular product coordinates are ignored. The sample includes the dimension and entry law, so uniform constants can be chosen before either one.
+
+In spacing coordinates, eigenvalues, shifts and affine offsets are multiplied by $\sqrt n$. [OriginalWindows](TwoPoint/OriginalWindows.lean) translates window events back to the original eigenvalue units. [LeastShift](TwoPoint/LeastShift.lean) and [Singular](TwoPoint/Singular.lean) identify the actual Mathlib singular values, including multiplicities. The gap over an empty index set is positive infinity. The two-dimensional metric is the maximum norm. The factorial-measure bounds use extended nonnegative reals to include infinite volumes.
+
+## Verify
+
+With Lean and Lake installed through elan, run these commands from the repository root.
 
 ```sh
 lake exe cache get
 python3 verify.py
 ```
 
-With a prebuilt Mathlib v4.35.0 checkout and its Lake dependencies, run `python3 verify.py --packages /path/to/.lake/packages`. This is the method used for the included log. The package directory should contain mathlib and its dependencies, each with built Lean objects. No third-party binaries are included here.
+Alternatively, `python3 verify.py --packages /path/to/.lake/packages --jobs 5` uses an existing built checkout with the pinned dependencies. The script builds all local sources from scratch in a temporary directory, treats warnings as errors, checks import coverage, runs [Audit.lean](Audit.lean) and records a source digest. It rejects new axioms and dependencies beyond `propext`, `Classical.choice` and `Quot.sound`.
 
-The verification script compiles each local source in dependency order in a fresh temporary directory, treats warnings as errors, checks root import coverage and runs [Audit.lean](Audit.lean). The audit inspects all local declarations, including compiler-generated declarations, rejecting local axioms and dependencies outside `propext`, `Classical.choice` and `Quot.sound`. The log prints the types of the final entry points so the assumptions can be inspected separately. For ordinary development use `lake build` and `lake env lean Audit.lean`.
+To run the independent [kernel replay](ReplayCheck.lean), first build the library in the project directory.
 
-A separate [kernel replay](KERNEL_REPLAY.txt) rechecks every distinct project declaration against Mathlib. After `lake build`, run `lake env lean --run ReplayCheck.lean`. This optional [driver](ReplayCheck.lean) uses the Lean kernel. A few identical equation lemmas generated in separate modules share a name. The driver compares their types and bodies before deduplicating.
+```sh
+lake build
+lake env lean Audit.lean
+lake env lean --run ReplayCheck.lean
+```
 
-## Mathematical conventions
+The [audit](VERIFICATION.txt) covers 4,814 entries in 456 modules. The [replay](KERNEL_REPLAY.txt) checks 4,808 distinct declarations against Mathlib after comparing the types and bodies of duplicate generated declarations. The offline [proof explorer](ProofGuide.html) indexes source-level declarations and their dependencies. Download it and open the file locally.
 
-A sample fixes a positive dimension and a real probability law satisfying (1.1). Coordinates are indexed by ordered pairs. The matrix at (i,j) reads the independent coordinate at (min i j, max i j). The unused lower-triangle coordinates have no effect. The entry law and dimension are universally quantified after both constants in `Bound`.
-
-Internally, eigenvalues, shifts and affine offsets are multiplied by √n. With this convention a radius is δ, the bulk endpoint is (2−κ)n and the gap threshold is ε/n. [Original.lean](TwoPoint/Original.lean) proves the conversions back to the units of §1, including ε times n to the power −3/2. [Singular.lean](TwoPoint/Singular.lean) proves the relation to the ordered singular values with multiplicity. The bounds use Mathlib's `Measure.real`. The headline events are Borel measurable. Upper bounds on auxiliary events may use outer probability so a measurable choice of eigenvectors is unnecessary.
-
-For the precise scope of each claim, inspect its Lean type. For example, open a file in this project with the Lean extension and enter
+To inspect the assumptions in Lean, put the following in a file in this project.
 
 ```lean
 import TwoPoint
-#check TwoPoint.Paper.statements
-#print TwoPoint.Paper.Statements
-#check TwoPoint.Paper.theorem12
-#check TwoPoint.Paper.corollary15_simple
-#check TwoPoint.theorem31
-#check TwoPoint.Paper.lemma41
-#print axioms TwoPoint.Paper.statements
+#check TwoPoint.Uniform.statements
+#print TwoPoint.Uniform.Statements
+#print axioms TwoPoint.Uniform.statements
+#check TwoPoint.Uniform.theorem14
+#check TwoPoint.Uniform.theorem21
+#check TwoPoint.Uniform.lemma23
+#print TwoPoint.Uniform.SchurEstimates
+#check TwoPoint.Uniform.Fresnel.lemma31_lists
+#check TwoPoint.Uniform.proposition32
 ```

@@ -9,95 +9,96 @@ Pinned Cli c24fe6078c630e89b489bffe59b3e20ac30d12c8
 Pinned mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679
 Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
 Checked TwoPoint.Model
-Checked TwoPoint.Torus
 Checked TwoPoint.EntryMGF
-Checked TwoPoint.Krylov
+Checked TwoPoint.Torus
 Checked TwoPoint.Counts
 Checked TwoPoint.Errors
+Checked TwoPoint.Krylov
+Checked TwoPoint.Deletion
+Checked TwoPoint.Frequency
+Checked TwoPoint.Entropy
+Checked TwoPoint.Decoupling
 Checked TwoPoint.Arithmetic
 Checked TwoPoint.Nets
-Checked TwoPoint.Frequency
-Checked TwoPoint.Decoupling
 Checked TwoPoint.Box
-Checked TwoPoint.Entropy
-Checked TwoPoint.LinearTail
-Checked TwoPoint.Deletion
-Checked TwoPoint.Cells
-Checked TwoPoint.NormBound
-Checked TwoPoint.SquareTail
 Checked TwoPoint.Widths
-Checked TwoPoint.Iteration
-Checked TwoPoint.Conditional
-Checked TwoPoint.Trace
-Checked TwoPoint.Holder
-Checked TwoPoint.Macroscopic
-Checked TwoPoint.Intervals
+Checked TwoPoint.Cells
 Checked TwoPoint.Gaussian
-Checked TwoPoint.Averaging
-Checked TwoPoint.SquareMGF
-Checked TwoPoint.Principal
+Checked TwoPoint.Conditional
 Checked TwoPoint.LocalLaw
 Checked TwoPoint.Translation
-Checked TwoPoint.SmallBall
+Checked TwoPoint.LinearTail
+Checked TwoPoint.Iteration
 Checked TwoPoint.Rectangular
 Checked TwoPoint.LatticeWeight
-Checked TwoPoint.Rows
-Checked TwoPoint.LatticeBall
-Checked TwoPoint.BlockLaw
 Checked TwoPoint.Cancellation
+Checked TwoPoint.SquareTail
+Checked TwoPoint.NormBound
+Checked TwoPoint.LatticeBall
+Checked TwoPoint.Holder
+Checked TwoPoint.Intervals
+Checked TwoPoint.SquareMGF
+Checked TwoPoint.Trace
 Checked TwoPoint.Shells
+Checked TwoPoint.Averaging
+Checked TwoPoint.Frames
+Checked TwoPoint.Powers
+Checked TwoPoint.Macroscopic
+Checked TwoPoint.CubeLaw
+Checked TwoPoint.FrequencyIntegral
+Checked TwoPoint.Seeds
+Checked TwoPoint.Cover
+Checked TwoPoint.Principal
+Checked TwoPoint.Bulk
+Checked TwoPoint.Singular
+Checked TwoPoint.Interior
+Checked TwoPoint.SmallBall
+Checked TwoPoint.Like
+Checked TwoPoint.Full
+Checked TwoPoint.Rows
+Checked TwoPoint.BlockLaw
+Checked TwoPoint.Main
 Checked TwoPoint.Annulus
 Checked TwoPoint.SymmetricRows
 Checked TwoPoint.Characteristic
 Checked TwoPoint.Blocks
-Checked TwoPoint.FrequencyIntegral
 Checked TwoPoint.FirstDistance
-Checked TwoPoint.Frames
 Checked TwoPoint.Dilation
 Checked TwoPoint.LazyLaw
-Checked TwoPoint.Powers
 Checked TwoPoint.LightBlock
 Checked TwoPoint.RegularDecay
-Checked TwoPoint.Seeds
-Checked TwoPoint.Cut
 Checked TwoPoint.VariableNet
+Checked TwoPoint.Cut
 Checked TwoPoint.Esseen
 Checked TwoPoint.ThreeBlocks
-Checked TwoPoint.Smoothing
 Checked TwoPoint.SparseNet
+Checked TwoPoint.Smoothing
+Checked TwoPoint.TorusModes
 Checked TwoPoint.Exposed
+Checked TwoPoint.DecayShells
 Checked TwoPoint.LinearBall
 Checked TwoPoint.Residual
-Checked TwoPoint.TorusModes
 Checked TwoPoint.JointBall
-Checked TwoPoint.CubeLaw
 Checked TwoPoint.SecondDistance
-Checked TwoPoint.Cover
 Checked TwoPoint.LaplaceBall
 Checked TwoPoint.UniformResidual
-Checked TwoPoint.Bulk
+Checked TwoPoint.TailCells
 Checked TwoPoint.ThreeColumns
 Checked TwoPoint.DiffuseBall
-Checked TwoPoint.Full
-Checked TwoPoint.Singular
-Checked TwoPoint.SpanMaps
-Checked TwoPoint.Main
-Checked TwoPoint.Like
-Checked TwoPoint.SparseTest
-Checked TwoPoint.Interior
-Checked TwoPoint.TailCells
-Checked TwoPoint.ProbeNet
 Checked TwoPoint.TailPartition
-Checked TwoPoint.SupportBound
+Checked TwoPoint.SpanMaps
 Checked TwoPoint.TailSum
-Checked TwoPoint.Incompressible
+Checked TwoPoint.SparseTest
 Checked TwoPoint.TruncatedPrice
+Checked TwoPoint.ProbeNet
+Checked TwoPoint.TruncatedMoment
+Checked TwoPoint.SupportBound
+Checked TwoPoint.ProductShells
+Checked TwoPoint.Incompressible
+Checked TwoPoint.ProductTail
 Checked TwoPoint.SmallScales
 Checked TwoPoint.RestrictedDecay
-Checked TwoPoint.TruncatedMoment
 Checked TwoPoint.MinorSpectral
-Checked TwoPoint.ProductShells
-Checked TwoPoint.ProductTail
 Checked TwoPoint.Resolvent
 Checked TwoPoint.MinorEvent
 Checked TwoPoint.MinorBound
@@ -125,6 +126,7 @@ Checked TwoPoint.Shuffle
 Checked TwoPoint.TiltMoments
 Checked TwoPoint.TiltedPhase
 Checked TwoPoint.ColumnPhase
+Checked TwoPoint.FairSwaps
 Checked TwoPoint.AveragePhase
 Checked TwoPoint.DiffuseRows
 Checked TwoPoint.PhaseKernel
@@ -132,45 +134,71 @@ Checked TwoPoint.PointwisePhase
 Checked TwoPoint.Reserve
 Checked TwoPoint.WeightedColumn
 Checked TwoPoint.DelocalizationCost
+Checked TwoPoint.JointIdentity
 Checked TwoPoint.ResponseRange
 Checked TwoPoint.DelocalizationNet
 Checked TwoPoint.PhaseBox
+Checked TwoPoint.SwapDecay
 Checked TwoPoint.WeightedTests
+Checked TwoPoint.ShortSpan
+Checked TwoPoint.MixedDifference
+Checked TwoPoint.FourierRectangle
+Checked TwoPoint.Resampling
 Checked TwoPoint.PoleDistance
+Checked TwoPoint.RestrictionEvent
+Checked TwoPoint.Monic
 Checked TwoPoint.DiagonalDeletion
+Checked TwoPoint.BlockRefresh
 Checked TwoPoint.ActualTests
+Checked TwoPoint.BlockPropagation
 Checked TwoPoint.DistanceBorel
+Checked TwoPoint.KrylovStage
 Checked TwoPoint.ColumnEvent
+Checked TwoPoint.KrylovIteration
 Checked TwoPoint.CommonDeletion
+Checked TwoPoint.MonicTail
 Checked TwoPoint.SpectralWidths
+Checked TwoPoint.Horner
 Checked TwoPoint.WidthAverage
+Checked TwoPoint.HornerBounds
 Checked TwoPoint.FixedCost
+Checked TwoPoint.MonicNet
 Checked TwoPoint.ColumnCost
+Checked TwoPoint.KrylovGap
 Checked TwoPoint.BesselStep
+Checked TwoPoint.MonicSpread
 Checked TwoPoint.DampingStep
+Checked TwoPoint.ShiftProduct
 Checked TwoPoint.QuadraticStep
 Checked TwoPoint.BesselDamping
+Checked TwoPoint.SpanPolynomial
+Checked TwoPoint.Geometry
 Checked TwoPoint.QuadraticWeight
 Checked TwoPoint.LazyMoments
+Checked TwoPoint.JointDamping
 Checked TwoPoint.QuadraticIntegral
 Checked TwoPoint.LazySquare
 Checked TwoPoint.Projection
+Checked TwoPoint.AnnulusRows
 Checked TwoPoint.QuadraticMGF
 Checked TwoPoint.GaussianPhase
 Checked TwoPoint.GaussianNorm
 Checked TwoPoint.Rademacher
+Checked TwoPoint.KernelDecay
+Checked TwoPoint.PairRestrictions
 Checked TwoPoint.SpectralForm
 Checked TwoPoint.TranslatedDistance
-Checked TwoPoint.CutBasis
-Checked TwoPoint.KernelDecay
-Checked TwoPoint.PhaseBound
-Checked TwoPoint.HansonWright
-Checked TwoPoint.TranslationBound
 Checked TwoPoint.KernelAxis
+Checked TwoPoint.PhaseBound
+Checked TwoPoint.CutBasis
 Checked TwoPoint.MacroDirections
-Checked TwoPoint.MixPhase
-Checked TwoPoint.Green
+Checked TwoPoint.HansonWright
+Checked TwoPoint.SumTail
+Checked TwoPoint.TranslationBound
 Checked TwoPoint.KernelTail
+Checked TwoPoint.Green
+Checked TwoPoint.JointInput
+Checked TwoPoint.MixPhase
 Checked TwoPoint.Arrow
 Checked TwoPoint.DualBudget
 Checked TwoPoint.KernelBoxes
@@ -178,123 +206,265 @@ Checked TwoPoint.TraceChange
 Checked TwoPoint.DampedCosine
 Checked TwoPoint.ColumnParameters
 Checked TwoPoint.MinorArrow
-Checked TwoPoint.JointProjection
 Checked TwoPoint.ConditionalBound
+Checked TwoPoint.JointProjection
 Checked TwoPoint.SchurFormula
-Checked TwoPoint.ProjectionSmallBall
 Checked TwoPoint.BoundedColumn
+Checked TwoPoint.ProjectionSmallBall
 Checked TwoPoint.GreenSystem
-Checked TwoPoint.RoundImage
-Checked TwoPoint.LinearTests
-Checked TwoPoint.GreenBorel
-Checked TwoPoint.FramePerturbation
-Checked TwoPoint.RectangleHS
-Checked TwoPoint.LinearPair
-Checked TwoPoint.GridTests
 Checked TwoPoint.DiagonalTail
-Checked TwoPoint.LinearSelection
-Checked TwoPoint.GridDetection
+Checked TwoPoint.LinearTests
+Checked TwoPoint.RoundImage
+Checked TwoPoint.GreenBorel
+Checked TwoPoint.LinearPair
+Checked TwoPoint.RectangleHS
+Checked TwoPoint.FramePerturbation
 Checked TwoPoint.MinorFluctuation
-Checked TwoPoint.FiberResidual
-Checked TwoPoint.SmallSingular
+Checked TwoPoint.LinearSelection
+Checked TwoPoint.GridTests
 Checked TwoPoint.RowError
-Checked TwoPoint.ColumnSetup
+Checked TwoPoint.FiberResidual
+Checked TwoPoint.GridDetection
 Checked TwoPoint.HigherSteps
-Checked TwoPoint.RightSingular
-Checked TwoPoint.MinorWindow
+Checked TwoPoint.ColumnSetup
+Checked TwoPoint.SmallSingular
 Checked TwoPoint.ExceptionalMass
-Checked TwoPoint.GaussianGram
-Checked TwoPoint.RectangleBound
-Checked TwoPoint.GoodColumn
-Checked TwoPoint.GaussianDeficit
 Checked TwoPoint.LargeDiagonal
+Checked TwoPoint.MinorWindow
+Checked TwoPoint.RightSingular
+Checked TwoPoint.RowAverage
+Checked TwoPoint.GoodColumn
+Checked TwoPoint.RectangleBound
+Checked TwoPoint.GaussianGram
+Checked TwoPoint.HeightFailure
 Checked TwoPoint.BoundedTest
+Checked TwoPoint.GaussianDeficit
+Checked TwoPoint.Descent
+Checked TwoPoint.BoundedSeed
 Checked TwoPoint.DeficitAverage
 Checked TwoPoint.ReturnTest
-Checked TwoPoint.BoundedSeed
+Checked TwoPoint.SemicircleRoot
+Checked TwoPoint.BoundedPairTest
 Checked TwoPoint.DoubleLaw
 Checked TwoPoint.ReturnNet
-Checked TwoPoint.BoundedPairTest
+Checked TwoPoint.ComplexDescent
+Checked TwoPoint.BoundedEqual
 Checked TwoPoint.DoubleFrame
 Checked TwoPoint.RegularFrame
-Checked TwoPoint.BoundedEqual
+Checked TwoPoint.LocalSemicircle
+Checked TwoPoint.Delocalization
 Checked TwoPoint.FrameWeight
-Checked TwoPoint.TorusIntegral
 Checked TwoPoint.DirectionRows
+Checked TwoPoint.TorusIntegral
+Checked TwoPoint.TwoSidedRows
+Checked TwoPoint.Price
 Checked TwoPoint.FrameSquare
 Checked TwoPoint.GoodFrame
 Checked TwoPoint.RowSelection
-Checked TwoPoint.FrameMoment
-Checked TwoPoint.Delocalization
-Checked TwoPoint.RowAverage
-Checked TwoPoint.RawFrame
-Checked TwoPoint.Price
-Checked TwoPoint.HeightFailure
-Checked TwoPoint.ProductLower
+Checked TwoPoint.UpperRows
 Checked TwoPoint.PriceAverage
-Checked TwoPoint.SecondMoment
-Checked TwoPoint.CubeMass
+Checked TwoPoint.FrameMoment
+Checked TwoPoint.SchurRoot
+Checked TwoPoint.FixedReturn
+Checked TwoPoint.UpperDescent
 Checked TwoPoint.MinorStep
-Checked TwoPoint.Descent
+Checked TwoPoint.RawFrame
+Checked TwoPoint.MoveSchur
+Checked TwoPoint.StepTransfer
+Checked TwoPoint.ProductLower
+Checked TwoPoint.SecondMoment
+Checked TwoPoint.RegularGram
+Checked TwoPoint.BoundedResults
+Checked TwoPoint.FixedMoment
+Checked TwoPoint.CubeMass
+Checked TwoPoint.BulkWidth
+Checked TwoPoint.Factorial
+Checked TwoPoint.BulkDecay
 Checked TwoPoint.CubeLinear
 Checked TwoPoint.RetainHalf
-Checked TwoPoint.StepTransfer
 Checked TwoPoint.FramePenalty
-Checked TwoPoint.SemicircleRoot
-Checked TwoPoint.BoundedResults
-Checked TwoPoint.FrameMove
-Checked TwoPoint.FrameFourier
-Checked TwoPoint.BulkWidth
-Checked TwoPoint.CubeWeight
-Checked TwoPoint.CrossCharacteristic
-Checked TwoPoint.BulkDecay
-Checked TwoPoint.CubeGeometry
-Checked TwoPoint.ComplexDescent
 Checked TwoPoint.ScaleMoment
+Checked TwoPoint.Thickening
+Checked TwoPoint.UpperCounts
+Checked TwoPoint.SmoothingCount
+Checked TwoPoint.FrameFourier
+Checked TwoPoint.FrameMove
+Checked TwoPoint.TruncatedKernel
+Checked TwoPoint.Marginal
+Checked TwoPoint.CountWindows
+Checked TwoPoint.CrossCharacteristic
+Checked TwoPoint.CubeWeight
+Checked TwoPoint.KernelMoments
+Checked TwoPoint.StartingScale
+Checked TwoPoint.AffineArea
+Checked TwoPoint.LocalCounts
+Checked TwoPoint.FixedMove
+Checked TwoPoint.CubeGeometry
+Checked TwoPoint.BulkCharges
+Checked TwoPoint.PlaneCovariance
 Checked TwoPoint.SplitFrame
 Checked TwoPoint.RetainedCube
-Checked TwoPoint.CountWindows
-Checked TwoPoint.CrossAction
-Checked TwoPoint.SpanBasis
-Checked TwoPoint.FramePacking
-Checked TwoPoint.CrossPhase
-Checked TwoPoint.StartingScale
-Checked TwoPoint.PackingCost
-Checked TwoPoint.FrameComparison
-Checked TwoPoint.BulkCharges
-Checked TwoPoint.FrameCover
-Checked TwoPoint.FrameEquation
 Checked TwoPoint.BulkPrices
-Checked TwoPoint.LocalCounts
-Checked TwoPoint.ParameterCover
+Checked TwoPoint.LowerWindows
+Checked TwoPoint.Ellipse
+Checked TwoPoint.FramePacking
 Checked TwoPoint.BulkTest
-Checked TwoPoint.LocalSemicircle
-Checked TwoPoint.NetEquation
+Checked TwoPoint.SpanBasis
+Checked TwoPoint.FixedRows
+Checked TwoPoint.CrossAction
+Checked TwoPoint.PackingCost
 Checked TwoPoint.BulkSeed
-Checked TwoPoint.LevelTest
+Checked TwoPoint.FixedPacking
+Checked TwoPoint.Sharpness
+Checked TwoPoint.CrossPhase
+Checked TwoPoint.FrameCover
 Checked TwoPoint.StructuralReduction
-Checked TwoPoint.ConcentrationLevel
+Checked TwoPoint.EllipseBranch
+Checked TwoPoint.FrameComparison
 Checked TwoPoint.FromArithmetic
+Checked TwoPoint.DeletionVolume
+Checked TwoPoint.FixedCover
+Checked TwoPoint.FrameEquation
+Checked TwoPoint.LineVolume
+Checked TwoPoint.PoleSelection
+Checked TwoPoint.ParameterCover
+Checked TwoPoint.NetEquation
+Checked TwoPoint.LevelTest
+Checked TwoPoint.ConcentrationLevel
+Checked TwoPoint.FixedEquation
 Checked TwoPoint.LargeLevel
+Checked TwoPoint.FixedLarge
 Checked TwoPoint.LatticeDirection
 Checked TwoPoint.FrameCode
+Checked TwoPoint.FixedCode
 Checked TwoPoint.CodeSize
+Checked TwoPoint.FixedSmall
 Checked TwoPoint.GridCover
+Checked TwoPoint.FixedPlan
 Checked TwoPoint.SmallLevel
 Checked TwoPoint.CountingPlan
 Checked TwoPoint.CountLevels
+Checked TwoPoint.FixedLevels
 Checked TwoPoint.GridFailure
 Checked TwoPoint.SpanWitness
+Checked TwoPoint.FixedTrial
+Checked TwoPoint.WeightedRound
 Checked TwoPoint.ArithmeticProof
 Checked TwoPoint.MainTheorems
-Checked TwoPoint.Intermediate
+Checked TwoPoint.SingleScale
+Checked TwoPoint.WeightedGrid
+Checked TwoPoint.PoleExclusion
 Checked TwoPoint.Transfer
+Checked TwoPoint.Intermediate
+Checked TwoPoint.WeightedScale
+Checked TwoPoint.SchurTest
+Checked TwoPoint.FactorialReduction
 Checked TwoPoint.GapMinimum
-Checked TwoPoint.DirectSimplicity
+Checked TwoPoint.UniformWindows
+Checked TwoPoint.SchurWitness
+Checked TwoPoint.WeightedLocal
+Checked TwoPoint.BulkFactorial
 Checked TwoPoint.Consequences
+Checked TwoPoint.Overlap
+Checked TwoPoint.RegularValues
+Checked TwoPoint.WeightedEvents
+Checked TwoPoint.DirectSimplicity
 Checked TwoPoint.Bernoulli
+Checked TwoPoint.UniformAffine
+Checked TwoPoint.RankRestriction
+Checked TwoPoint.RegularDeletion
+Checked TwoPoint.SignGroups
+Checked TwoPoint.RevisedResults
+Checked TwoPoint.AllRanks
+Checked TwoPoint.RegularReduction
+Checked TwoPoint.TripleSlots
+Checked TwoPoint.TripleEvent
+Checked TwoPoint.SchurFourier
+Checked TwoPoint.TripleKernel
+Checked TwoPoint.FrequencyEllipses
+Checked TwoPoint.DyadicSchur
+Checked TwoPoint.SpectralSpan
+Checked TwoPoint.DoublePole
+Checked TwoPoint.JointMultiplier
+Checked TwoPoint.JointRange
+Checked TwoPoint.Proposition32
+Checked TwoPoint.WeightedRestriction
+Checked TwoPoint.Theorem21
+Checked TwoPoint.FresnelBase
+Checked TwoPoint.FresnelStep
+Checked TwoPoint.FresnelBounds
+Checked TwoPoint.FresnelKernel
+Checked TwoPoint.FresnelEnvelope
+Checked TwoPoint.FresnelPrice
+Checked TwoPoint.ColumnTransform
+Checked TwoPoint.AxisDecay
+Checked TwoPoint.AxisIteration
+Checked TwoPoint.ProjectionMoments
+Checked TwoPoint.LinearDifference
+Checked TwoPoint.MixedWeights
+Checked TwoPoint.ShiftLattice
+Checked TwoPoint.ShiftDamping
+Checked TwoPoint.ShiftEstimate
+Checked TwoPoint.RobustJoint
+Checked TwoPoint.LinearProfile
+Checked TwoPoint.WeightedProfile
+Checked TwoPoint.JointFamily
+Checked TwoPoint.LinearMinor
+Checked TwoPoint.BoxGaussian
+Checked TwoPoint.TranslatedBessel
+Checked TwoPoint.BoxWidths
+Checked TwoPoint.ColumnBessel
+Checked TwoPoint.BoxCost
+Checked TwoPoint.ManyCoefficients
+Checked TwoPoint.BoxMonomial
+Checked TwoPoint.GramPower
+Checked TwoPoint.Lemma31
+Checked TwoPoint.GramDeletion
+Checked TwoPoint.SumGaussian
+Checked TwoPoint.GramSaving
+Checked TwoPoint.ProjectionDamping
+Checked TwoPoint.FrequencyChoice
+Checked TwoPoint.SignedBasis
+Checked TwoPoint.ChoiceBound
+Checked TwoPoint.SpectralPowers
+Checked TwoPoint.EigenvectorBoxes
+Checked TwoPoint.DampingError
+Checked TwoPoint.GramPacket
+Checked TwoPoint.PacketSplit
+Checked TwoPoint.PacketPrice
+Checked TwoPoint.PacketControl
+Checked TwoPoint.PacketBound
+Checked TwoPoint.PacketSum
+Checked TwoPoint.CollectedBound
+Checked TwoPoint.PoleProfile
+Checked TwoPoint.PoleResidual
+Checked TwoPoint.PoleCost
+Checked TwoPoint.PoleGram
+Checked TwoPoint.PoleLaw
+Checked TwoPoint.PoleRange
+Checked TwoPoint.PoleRemainder
+Checked TwoPoint.PoleShells
+Checked TwoPoint.PoleEstimate
+Checked TwoPoint.UniformInput
+Checked TwoPoint.UniformTheorems
+Checked TwoPoint.RegularRegion
+Checked TwoPoint.OriginalWindows
+Checked TwoPoint.RegularPair
+Checked TwoPoint.UniformStatements
+Checked TwoPoint.LineMass
+Checked TwoPoint.UniformTransfer
+Checked TwoPoint.LineChoice
+Checked TwoPoint.LineSaving
+Checked TwoPoint.LineCollected
+Checked TwoPoint.LineMinor
+Checked TwoPoint.LineLaw
+Checked TwoPoint.LineSmoothing
+Checked TwoPoint.LineShells
+Checked TwoPoint.RegularLine
+Checked TwoPoint.Lemma23
+Checked TwoPoint.SchurCoordinates
 Checked TwoPoint
-Audited 3133 declarations, including generated declarations, in 286 modules.
+Audited 4814 declarations, including generated declarations, in 456 modules.
 'TwoPoint.from_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TwoPoint.full_from_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
 TwoPoint.from_columns {B : ℝ} (I : TwoPoint.ColumnInputs B) : TwoPoint.Results B
@@ -662,5 +832,780 @@ TwoPoint.Paper.direct_simple (B : ℝ) :
             s.μ.real {ω | ∃ i j, i ≠ j ∧ TwoPoint.Paper.singular s ω i = TwoPoint.Paper.singular s ω j} ≤
               C * Real.exp (-c * s.N)
 Direct gap and simplicity proofs use Theorem 3.1 and Lemma 2.1. No reference to Lemma 4.1, (4.2) or the bootstrap.
-Source SHA-256 b8222571f2a52680a605454cffc0687aca1d4b938505a272cd23b2f06dcad4b1
+TwoPoint.Uniform.proposition17 (B : ℝ) :
+  ∃ t₀ c,
+    0 < t₀ ∧
+      0 < c ∧
+        ∀ (s : TwoPoint.Sample B) (t : ℝ),
+          1 / s.N ≤ t →
+            t ≤ t₀ →
+              (∃ a, |a| ≤ √s.N ∧ c * t ≤ s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t}) ∧
+                (∃ a b,
+                    |a| ≤ √s.N ∧
+                      |b| ≤ √s.N ∧
+                        1 / √s.N ≤ |a - b| ∧
+                          c * t ^ 2 ≤ s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t ∧ TwoPoint.Paper.d s ω b ≤ t}) ∧
+                  ∃ a b,
+                    |a| ≤ √s.N ∧
+                      |b| ≤ √s.N ∧
+                        |a - b| = t / √s.N ∧
+                          c * t ≤ s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t ∧ TwoPoint.Paper.d s ω b ≤ t}
+TwoPoint.Uniform.bulk_factorial {K Δ : ℝ} (B : ℝ) (hK : 0 < K) (hk : K < 2) (hΔ : 0 < Δ) :
+  TwoPoint.Uniform.Regional B (TwoPoint.Uniform.bulkRegion K Δ)
+TwoPoint.Uniform.lemma22 (B : ℝ) :
+  ∃ b C c,
+    0 < b ∧
+      1 ≤ C ∧
+        0 < c ∧
+          ∀ (s : TwoPoint.Sample B),
+            ∃ E,
+              s.μ.real E ≤ C * TwoPoint.err c s.N ∧
+                ∀ ω ∉ E,
+                  ∀ (i j : Fin s.n),
+                    ∃ S,
+                      1 / 2 * s.N ≤ ↑S.card ∧
+                        ∀ k ∈ S,
+                          TwoPoint.Uniform.eligible s.N b (((s.basis ω) i).ofLp k) ∧
+                            TwoPoint.Uniform.eligible s.N b (((s.basis ω) j).ofLp k)
+TwoPoint.Uniform.lemma24_count (B : ℝ) :
+  ∃ C c,
+    1 ≤ C ∧
+      0 < c ∧
+        ∀ (s : TwoPoint.Sample B) (x u : ℝ),
+          1 ≤ u → s.μ.real {ω | u ≤ ↑(TwoPoint.pointCount (s.eig ω) x 1)} ≤ C * TwoPoint.err c u
+TwoPoint.Uniform.lemma24_moment {p : ℝ} (B : ℝ) (hp : 0 < p) :
+  ∃ L,
+    1 ≤ L ∧
+      ∀ (s : TwoPoint.Sample B) (N x y : ℝ),
+        s.N ≤ N →
+          MeasureTheory.Integrable (fun ω => TwoPoint.Uniform.kStar s N x y ω ^ p) s.μ ∧
+            ∫ (ω : s.Ω), TwoPoint.Uniform.kStar s N x y ω ^ p ∂s.μ ≤ L
+TwoPoint.Uniform.factorial_of_regular {B : ℝ} (H : TwoPoint.Uniform.RegularValues B) :
+  Nonempty (TwoPoint.Uniform.FactorialBound B)
+TwoPoint.Uniform.theorem14_of_windows {B : ℝ} (H : TwoPoint.Uniform.DisjointWindows B) :
+  ∃ C a c,
+    1 ≤ C ∧
+      0 < a ∧
+        0 < c ∧
+          ∀ (s : TwoPoint.Sample B),
+            (∀ (U : Set ℝ),
+                MeasurableSet U →
+                  ENNReal.ofReal (TwoPoint.Uniform.α₁ s U) ≤
+                    ENNReal.ofReal C * MeasureTheory.volume (Metric.cthickening (TwoPoint.err a s.N) U) +
+                      ENNReal.ofReal (C * TwoPoint.err c s.N)) ∧
+              ∀ (U : Set (ℝ × ℝ)),
+                MeasurableSet U →
+                  ENNReal.ofReal (TwoPoint.Uniform.α₂ s U) ≤
+                    ENNReal.ofReal C * MeasureTheory.volume (Metric.cthickening (TwoPoint.err a s.N) U) +
+                      ENNReal.ofReal (C * TwoPoint.err c s.N)
+TwoPoint.Uniform.proposition11_of_windows {B : ℝ} (H : TwoPoint.Uniform.DisjointWindows B) :
+  ∃ C c,
+    1 ≤ C ∧
+      0 < c ∧
+        ∀ (s : TwoPoint.Sample B) (a t : ℝ),
+          0 ≤ t →
+            s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t} ≤
+                ∫ (ω : s.Ω), ↑(TwoPoint.pointCount (s.eig ω) (√s.N * a) t) ∂s.μ ∧
+              ∫ (ω : s.Ω), ↑(TwoPoint.pointCount (s.eig ω) (√s.N * a) t) ∂s.μ ≤ C * t + C * Real.exp (-c * s.N)
+TwoPoint.Uniform.theorem12_of_windows {B : ℝ} (H : TwoPoint.Uniform.DisjointWindows B) :
+  ∃ C c,
+    1 ≤ C ∧
+      0 < c ∧
+        ∀ (s : TwoPoint.Sample B) (a b t u : ℝ),
+          0 ≤ t →
+            0 ≤ u →
+              s.μ.real (TwoPoint.Uniform.distinctHit s (√s.N * a) (√s.N * b) t u) ≤
+                  C * t * u + C * Real.exp (-c * s.N) ∧
+                s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t ∧ TwoPoint.Paper.d s ω b ≤ u} ≤
+                    C *
+                        (t * u +
+                          √s.N *
+                            MeasureTheory.volume.real
+                              (TwoPoint.Uniform.interval s a t ∩ TwoPoint.Uniform.interval s b u)) +
+                      C * Real.exp (-c * s.N) ∧
+                  (a ≠ b →
+                    s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t ∧ TwoPoint.Paper.d s ω b ≤ u} ≤
+                      C * (min 1 (√s.N * |a - b|))⁻¹ * t * u + C * Real.exp (-c * s.N))
+TwoPoint.Uniform.corollary13_of_windows {B : ℝ} (H : TwoPoint.Uniform.DisjointWindows B) :
+  ∃ C c,
+    1 ≤ C ∧
+      0 < c ∧
+        ∀ (s : TwoPoint.Sample B) (Δ σ a b t u : ℝ),
+          0 < Δ →
+            0 ≤ σ →
+              σ ≤ 1 →
+                Δ * s.N ^ (σ - 1 / 2) ≤ |a - b| →
+                  0 ≤ t →
+                    0 ≤ u →
+                      s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t ∧ TwoPoint.Paper.d s ω b ≤ u} ≤
+                        C * max 1 Δ⁻¹ * t * u + C * Real.exp (-c * s.N)
+TwoPoint.Uniform.corollary15_of_windows {B : ℝ} (H : TwoPoint.Uniform.DisjointWindows B) :
+  ∃ C c,
+    1 ≤ C ∧
+      0 < c ∧
+        ∀ (s : TwoPoint.Sample B) (ε : ℝ),
+          0 ≤ ε →
+            s.μ.real {ω | TwoPoint.Paper.gapMin s ω Set.univ ≤ ↑(ε * s.N ^ (-3 / 2))} ≤ C * ε + C * Real.exp (-c * s.N)
+TwoPoint.Uniform.corollary16_of_windows {B : ℝ} (H : TwoPoint.Uniform.DisjointWindows B) :
+  ∃ c,
+    0 < c ∧
+      ∀ (A : ℝ),
+        0 ≤ A →
+          ∃ C,
+            1 ≤ C ∧
+              ∀ (s : TwoPoint.Sample B) (b D ε : ℝ),
+                |b| ≤ A →
+                  0 ≤ ε →
+                    s.μ.real
+                        {ω |
+                          ∃ i j,
+                            i ≠ j ∧
+                              |TwoPoint.Paper.eigen s ω i + b * TwoPoint.Paper.eigen s ω j - D| ≤ ε * s.N ^ (-3 / 2)} ≤
+                      C * ε + C * Real.exp (-c * s.N)
+'TwoPoint.Uniform.proposition17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Uniform.lemma24_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Uniform.factorial_of_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.Plane.lemma41.{u_1} {ι : Type u_1} [DecidableEq ι] (I : Finset ι) (f g a : ι → ℝ) (m : ℕ) (V : ℝ)
+  {l P : ℝ} (hl : 0 < l) (hP : 0 < P) (h : ∀ i ∈ I, ∀ j ∈ I, i ≠ j → |a i * a j| ≤ P) :
+  MeasureTheory.volume (TwoPoint.Uniform.Plane.exceptional I f g a m V l) ≤
+    ENNReal.ofReal (TwoPoint.Uniform.Plane.tree m * V ^ 2 / l * P)
+TwoPoint.Uniform.factorial_of_decay {B : ℝ} (H : TwoPoint.Uniform.DecayInput B) :
+  Nonempty (TwoPoint.Uniform.FactorialBound B)
+'TwoPoint.Uniform.Plane.lemma41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Uniform.factorial_of_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.joint_identity {n : ℕ} {B : ℝ} (ν : TwoPoint.EntryLaw B) (T : TwoPoint.Operator n) (v : TwoPoint.Vec n)
+  (hs : ∀ (u w : TwoPoint.Vec n), inner ℝ u (T w) = inner ℝ (T u) w) :
+  TwoPoint.Uniform.jointChar ν T v ^ 2 =
+    ∫ (z : (Fin n → ℝ) × (Fin n → ℝ)),
+      ∏ i, Real.cos (2 * Real.pi * TwoPoint.Uniform.mismatch z i * (TwoPoint.Uniform.direction T v z).ofLp i) ∂ν.twins n
+TwoPoint.Uniform.uniform_joint {B K : ℝ} {q : ℕ}
+  (H : TwoPoint.Uniform.WeightedRestriction B K (TwoPoint.smallConst B / 8) 1 (4 * TwoPoint.upperScale B) q) :
+  ∃ b c C d,
+    0 < b ∧
+      0 < c ∧
+        1 ≤ C ∧
+          0 < d ∧
+            ∀ (s : TwoPoint.Sample B),
+              ∃ E, s.μ.real E ≤ C * TwoPoint.err d s.N ∧ ∀ ω ∉ E, TwoPoint.Uniform.JointBound s ω K q b c d
+TwoPoint.Uniform.proposition32_of_restriction {B K : ℝ} {q : ℕ} (hK : 1 ≤ K)
+  (H :
+    TwoPoint.Uniform.WeightedRestriction B (TwoPoint.Uniform.spanRange B K) (TwoPoint.smallConst B / 8) 1
+      (4 * TwoPoint.upperScale B) (4 + q)) :
+  TwoPoint.Uniform.Proposition32 B K q
+'TwoPoint.Uniform.joint_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Uniform.proposition32_of_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.monic_tail (B : ℝ) (q : ℕ) :
+  ∃ ρ a,
+    0 < ρ ∧
+      0 < a ∧
+        ∀ᶠ (N : ℝ) in Filter.atTop,
+          ∀ (m : TwoPoint.Sample B),
+            m.N = N →
+              ∀ (v : TwoPoint.Vec m.n),
+                ‖v‖ = 1 →
+                  ∀ (p : ℕ → TwoPoint.Vec m.n),
+                    m.μ.real {x | ‖TwoPoint.Uniform.monic v p q (m.normalized x)‖ ≤ ρ} ≤ 16 * TwoPoint.err a N
+TwoPoint.Uniform.proposition63 {K : ℝ} (B : ℝ) (k : ℕ) (hK : 0 ≤ K) :
+  ∃ d M δ η A a,
+    0 < d ∧
+      0 < M ∧
+        0 < δ ∧
+          0 < η ∧
+            1 ≤ A ∧
+              0 < a ∧
+                ∀ᶠ (N : ℝ) in Filter.atTop,
+                  ∀ (m : TwoPoint.Sample B),
+                    m.N = N →
+                      ∀ (w : TwoPoint.Vec m.n),
+                        ‖w‖ = 1 →
+                          ∃ E,
+                            m.μ.real E ≤ A * TwoPoint.err a N ∧
+                              ∀ x ∉ E,
+                                ‖m.op x‖ ≤ 2 * TwoPoint.threshold B * √m.N ∧
+                                  TwoPoint.Uniform.Geometry K d M δ η k (m.normalized x) w
+'TwoPoint.Uniform.monic_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Uniform.proposition63' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.Many.level_cover {B C s α K m L δ : ℝ} (r : ℕ) (H : TwoPoint.RectangleControl B C s α) (hK : 0 < K)
+  (hm : 0 < m) (hδ : 0 < δ) (hL : 8 ≤ L) (hL' : 4 / √m ≤ L) :
+  ∃ b,
+    0 < b ∧
+      ∀ᶠ (N : ℝ) in Filter.atTop,
+        ∀ {d l : ℕ},
+          N = ↑d + ↑l →
+            δ * N ≤ ↑d →
+              N ≤ 2 * ↑l →
+                ↑(d + d) ≤ α * ↑l →
+                  0 < r →
+                    ∀ (ν : TwoPoint.EntryLaw B) (t : ℝ),
+                      TwoPoint.err b N ≤ t →
+                        t ≤ 1 / L →
+                          ∀ {ι : Type} (Z : ι → TwoPoint.RawFrame d l r),
+                            (∀ (i : ι), TwoPoint.CenterAt ν N K m t ((L * t) ^ (r * (d + l))) (Z i)) →
+                              ∃ J,
+                                ↑J.card ≤
+                                    (TwoPoint.Uniform.Many.factor r * TwoPoint.levelFactor B C s m / (L ^ 2 * t)) ^
+                                      (r * (d + l)) ∧
+                                  ∀ (i : ι), ∃ j ∈ J, TwoPoint.frameSize (Z i - Z j) ≤ 16 * N * t ^ 2
+TwoPoint.Uniform.Many.all_estimate {δ η K M L p l : ℝ} (B : ℝ) (hK : 0 < K) (hM : 0 < M) (hδ : 0 < δ) (hη : 0 < η)
+  (hp : 0 < p) (hl : 0 < l) (hL : 0 < L) (k : ℕ) :
+  TwoPoint.Uniform.Many.Estimate (fun r => 0 < r ∧ r ≤ k) B K M δ η p l L
+TwoPoint.Uniform.weighted_restriction {K p l L : ℝ} (B : ℝ) (k : ℕ) (hK : 0 ≤ K) (hp : 0 < p) (hl : 0 < l)
+  (hL : 0 < L) : TwoPoint.Uniform.WeightedRestriction B K p l L k
+TwoPoint.Uniform.theorem21 {k : ℕ} {K p l L : ℝ} (B : ℝ) (hk : 0 < k) (hK : 0 ≤ K) (hp : 0 < p) (hl : 0 < l)
+  (hL : 0 < L) : TwoPoint.Uniform.WeightedRestriction B K p l L k ∧ TwoPoint.Uniform.EigenBound B k
+TwoPoint.Uniform.proposition32 {K : ℝ} (B : ℝ) (q : ℕ) (hK : 1 ≤ K) : TwoPoint.Uniform.Proposition32 B K q
+'TwoPoint.Uniform.theorem21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Uniform.proposition32' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.Fresnel.scalar_kernel {z : ℂ} {p : ℕ} {h U : ℝ} (hr : 0 < z.re) (hh : 1 ≤ h) (hu : 1 ≤ U)
+  (hz : h * U ≤ √‖z‖) (hp : p ≤ 16) :
+  ∃ f,
+    Continuous f ∧
+      MeasureTheory.Integrable f MeasureTheory.volume ∧
+        (∀ (t : ℝ),
+            ‖f t‖ ≤
+              1 / (h * U ^ (p + 1)) *
+                (17 ^ 16 * TwoPoint.Uniform.Fresnel.envelope (TwoPoint.Uniform.Fresnel.dual z).re t)) ∧
+          ∀ (x : ℝ), TwoPoint.Uniform.Fresnel.ft f x = (↑h * ↑x) ^ p * TwoPoint.Uniform.Fresnel.G z x
+TwoPoint.Uniform.Fresnel.Control.iterate {B D c a b : ℝ} {m : TwoPoint.Sample B} {W : m.Ω} {F : TwoPoint.Col m.n → ℂ}
+  {A S : Finset (Fin m.n)} (y : Fin m.n → ℝ) (H : TwoPoint.Uniform.Fresnel.Control m W A F c a b) (hc : 0 < c)
+  (hd : 1 ≤ D) {z : Fin m.n → ℂ} {h U : Fin m.n → ℝ} {p : Fin m.n → ℕ} (hs : S ⊆ A)
+  (hw :
+    ∀ j ∈ S,
+      0 < (z j).re ∧
+        1 ≤ h j ∧ 1 ≤ U j ∧ h j * U j ≤ √‖z j‖ ∧ p j ≤ 16 ∧ 1 ≤ (TwoPoint.Uniform.Fresnel.dual (z j)).re * D ^ 2) :
+  TwoPoint.Uniform.Fresnel.Control m W (A \ S) (fun X => F X * TwoPoint.Uniform.Fresnel.phaseProd m W S z h p y X) c
+    (a * TwoPoint.Uniform.Fresnel.factor c ^ S.card * ∏ j ∈ S, TwoPoint.Uniform.Fresnel.price (h j) (U j) (p j))
+    (b * (D ^ 18 * TwoPoint.Uniform.Fresnel.factor 1) ^ S.card *
+      ∏ j ∈ S, TwoPoint.Uniform.Fresnel.price (h j) (U j) (p j))
+TwoPoint.Uniform.Fresnel.family {K : ℝ} (B : ℝ) (q : ℕ) (hK : 1 ≤ K) : TwoPoint.Uniform.Fresnel.FamilyEstimate B K q
+TwoPoint.Uniform.Fresnel.weighted_control (B : ℝ) (P : ℕ) :
+  ∃ C,
+    1 ≤ C ∧
+      ∀ {p : ℕ},
+        p ≤ P →
+          ∀ {b c a g L r : ℝ},
+            0 < r →
+              ↑(2 ^ P) * r ≤ TwoPoint.Uniform.Fresnel.speed b c a g →
+                0 ≤ L →
+                  ∀ {m : TwoPoint.Sample B} {W : m.Ω} {A : Finset (Fin m.n)} {T : TwoPoint.Operator m.n}
+                    {F : TwoPoint.Col m.n → ℂ},
+                    TwoPoint.Uniform.Fresnel.Joint m W A T b c a →
+                      TwoPoint.Uniform.sumDamping m.law T c ≤ Real.exp (-g * L) →
+                        TwoPoint.Uniform.Fresnel.Monomial (TwoPoint.Uniform.Fresnel.carrier T) p F →
+                          TwoPoint.Uniform.Fresnel.Control m W A F r (C * Real.exp (-r * L)) (C * TwoPoint.err r m.N)
+TwoPoint.Uniform.Fresnel.lemma31 (B : ℝ) (q : ℕ) :
+  ∃ C a,
+    1 ≤ C ∧
+      0 < a ∧
+        ∃ E,
+          (∀ (m : TwoPoint.Sample B), m.μ.real (E m) ≤ C * TwoPoint.err a m.N) ∧
+            ∀ (s : ℝ),
+              1 ≤ s →
+                ∃ D d, 0 < D ∧ 0 < d ∧ ∀ (m : TwoPoint.Sample B), ∀ W ∉ E m, TwoPoint.Uniform.Fresnel.Tests m W q s D d
+'TwoPoint.Uniform.Fresnel.Control.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Uniform.Fresnel.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Uniform.Fresnel.weighted_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.Uniform.Fresnel.lemma31' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.Fresnel.collected_bound {B D c a b U L ε R : ℝ} {m : TwoPoint.Sample B} {W : m.Ω}
+  {H F : Finset (Fin m.n)} {T : TwoPoint.Operator m.n} {s r : Fin m.n → ℝ} {δ C : ℝ}
+  (h : TwoPoint.Uniform.Fresnel.Ready B b c a δ C) (hs : TwoPoint.Uniform.Fresnel.Space R D ε s r) (hH : H.card ≤ 36)
+  (hu : 1 ≤ U) (hf : ∀ i ∈ F, s i ^ 2 * U ^ 2 ≤ |r i|) (he : ∀ i ∉ H, s i = 1)
+  (hj : TwoPoint.Uniform.Fresnel.Joint m W (H ∪ F) T b c a)
+  (ht : T = TwoPoint.multiplier (m.basis W) (TwoPoint.Uniform.outside m (H ∪ F) r))
+  (hd : TwoPoint.Uniform.sumDamping m.law T c ≤ Real.exp (-TwoPoint.Uniform.dampRate B c * L)) {f g : Fin m.n → ℝ}
+  {z : ℝ × ℝ} {V : ℝ} (hv : 0 < V) (hp : ∀ (i j : Fin m.n), i ≠ j → |s i * s j| ≤ V)
+  (hq : TwoPoint.Uniform.Plane.Choice H F f g z U V L) :
+  have x := fun i => s i * f i;
+  have y := fun i => s i * g i;
+  MeasureTheory.Integrable (TwoPoint.Uniform.Fresnel.blend m W H s x y r) (m.law.cols m.n) ∧
+    ‖∫ (X : Fin m.n → ℝ), TwoPoint.Uniform.Fresnel.blend m W H s x y r X ∂m.law.cols m.n‖ ≤
+      (TwoPoint.Uniform.Fresnel.leading C δ * TwoPoint.Uniform.Plane.weightCost x y / ∏ i ∈ H, s i) * U⁻¹ ^ 8 +
+        TwoPoint.Uniform.Fresnel.packetError B C δ R D ε m.N * TwoPoint.Uniform.Plane.weightCost x y
+'TwoPoint.Uniform.Fresnel.collected_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.Selection.estimate {B c a b U δ C R N x y α : ℝ} {m : TwoPoint.Sample B} {W : m.Ω} {θ : ℝ × ℝ}
+  {K M : ℝ} (S : TwoPoint.Uniform.Selection m W N x y) (hc : 0 < c) (h : TwoPoint.Uniform.Fresnel.Ready B b c a δ C)
+  (hj : TwoPoint.Uniform.Fresnel.Family m W K 44 b c a) (hN : m.N + 1 = N) (hx : |x| ≤ K * N) (hy : |y| ≤ K * N)
+  (hn : TwoPoint.Uniform.Ample α N) (ha : 0 < α) (hb : 4 * α ≤ b) (hd : 1000000 * α ≤ δ)
+  (h₁ : TwoPoint.Uniform.away m W N x (TwoPoint.err α N)) (h₂ : TwoPoint.Uniform.away m W N y (TwoPoint.err α N))
+  (hm : TwoPoint.Uniform.gramFactor R * TwoPoint.Uniform.tailCost B C ≤ M)
+  (hθ : θ ∈ TwoPoint.Uniform.FourierBox R (TwoPoint.err (4 * α) N)) (hu : 1 ≤ U)
+  (hz : U = 1 ∨ θ ∉ TwoPoint.Uniform.Plane.region (S.fast x) (S.fast y) S.pairScale U) :
+  MeasureTheory.Integrable (S.mix θ) (m.law.cols m.n) ∧
+    TwoPoint.Uniform.char2 (S.law R) (TwoPoint.Uniform.Q m W N x) (TwoPoint.Uniform.Q m W N y) θ ≤
+      S.height R C δ * U⁻¹ ^ 8 + M * TwoPoint.err (4 * α) N ^ 2
+'TwoPoint.Uniform.Selection.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.fourier_at {B c a b δ C R N x y α : ℝ} {m : TwoPoint.Sample B} {W : m.Ω} {K M : ℝ} (hc : 0 < c)
+  (h : TwoPoint.Uniform.Fresnel.Ready B b c a δ C) (hj : TwoPoint.Uniform.Fresnel.Family m W K 44 b c a)
+  (hN : m.N + 1 = N) (hx : |x| ≤ K * N) (hy : |y| ≤ K * N) (hn : TwoPoint.Uniform.Ample α N) (ha : 0 < α)
+  (hb : 4 * α ≤ b) (hd : 1000000 * α ≤ δ) (hM : 1 ≤ M)
+  (hm : TwoPoint.Uniform.gramFactor R * TwoPoint.Uniform.tailCost B C ≤ M) (hs : TwoPoint.Uniform.shellCost R C δ ≤ M) :
+  TwoPoint.Uniform.FourierAt m W N R x y (TwoPoint.err α N) (TwoPoint.err (4 * α) N) M
+'TwoPoint.Uniform.fourier_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.fourier_input (B : ℝ) : TwoPoint.Uniform.FourierInput B
+'TwoPoint.Uniform.fourier_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.regular_values (B : ℝ) : TwoPoint.Uniform.RegularValues B
+'TwoPoint.Uniform.regular_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.disjoint_windows (B : ℝ) : TwoPoint.Uniform.DisjointWindows B
+'TwoPoint.Uniform.disjoint_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.factorial_bound (B : ℝ) : Nonempty (TwoPoint.Uniform.FactorialBound B)
+'TwoPoint.Uniform.factorial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.proposition11 (B : ℝ) :
+  ∃ C c,
+    1 ≤ C ∧
+      0 < c ∧
+        ∀ (s : TwoPoint.Sample B) (a t : ℝ),
+          0 ≤ t →
+            s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t} ≤
+                ∫ (ω : s.Ω), ↑(TwoPoint.pointCount (s.eig ω) (√s.N * a) t) ∂s.μ ∧
+              ∫ (ω : s.Ω), ↑(TwoPoint.pointCount (s.eig ω) (√s.N * a) t) ∂s.μ ≤ C * t + C * Real.exp (-c * s.N)
+'TwoPoint.Uniform.proposition11' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.theorem12 (B : ℝ) :
+  ∃ C c,
+    1 ≤ C ∧
+      0 < c ∧
+        ∀ (s : TwoPoint.Sample B) (a b t u : ℝ),
+          0 ≤ t →
+            0 ≤ u →
+              s.μ.real (TwoPoint.Uniform.distinctHit s (√s.N * a) (√s.N * b) t u) ≤
+                  C * t * u + C * Real.exp (-c * s.N) ∧
+                s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t ∧ TwoPoint.Paper.d s ω b ≤ u} ≤
+                    C *
+                        (t * u +
+                          √s.N *
+                            MeasureTheory.volume.real
+                              (TwoPoint.Uniform.interval s a t ∩ TwoPoint.Uniform.interval s b u)) +
+                      C * Real.exp (-c * s.N) ∧
+                  (a ≠ b →
+                    s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t ∧ TwoPoint.Paper.d s ω b ≤ u} ≤
+                      C * (min 1 (√s.N * |a - b|))⁻¹ * t * u + C * Real.exp (-c * s.N))
+'TwoPoint.Uniform.theorem12' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.corollary13 (B : ℝ) :
+  ∃ C c,
+    1 ≤ C ∧
+      0 < c ∧
+        ∀ (s : TwoPoint.Sample B) (Δ σ a b t u : ℝ),
+          0 < Δ →
+            0 ≤ σ →
+              σ ≤ 1 →
+                Δ * s.N ^ (σ - 1 / 2) ≤ |a - b| →
+                  0 ≤ t →
+                    0 ≤ u →
+                      s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t ∧ TwoPoint.Paper.d s ω b ≤ u} ≤
+                        C * max 1 Δ⁻¹ * t * u + C * Real.exp (-c * s.N)
+'TwoPoint.Uniform.corollary13' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.theorem14 (B : ℝ) :
+  ∃ C a c,
+    1 ≤ C ∧
+      0 < a ∧
+        0 < c ∧
+          ∀ (s : TwoPoint.Sample B),
+            (∀ (U : Set ℝ),
+                MeasurableSet U →
+                  ENNReal.ofReal (TwoPoint.Uniform.α₁ s U) ≤
+                    ENNReal.ofReal C * MeasureTheory.volume (Metric.cthickening (TwoPoint.err a s.N) U) +
+                      ENNReal.ofReal (C * TwoPoint.err c s.N)) ∧
+              ∀ (U : Set (ℝ × ℝ)),
+                MeasurableSet U →
+                  ENNReal.ofReal (TwoPoint.Uniform.α₂ s U) ≤
+                    ENNReal.ofReal C * MeasureTheory.volume (Metric.cthickening (TwoPoint.err a s.N) U) +
+                      ENNReal.ofReal (C * TwoPoint.err c s.N)
+'TwoPoint.Uniform.theorem14' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.corollary15 (B : ℝ) :
+  ∃ C c,
+    1 ≤ C ∧
+      0 < c ∧
+        ∀ (s : TwoPoint.Sample B) (ε : ℝ),
+          0 ≤ ε →
+            s.μ.real {ω | TwoPoint.Paper.gapMin s ω Set.univ ≤ ↑(ε * s.N ^ (-3 / 2))} ≤ C * ε + C * Real.exp (-c * s.N)
+'TwoPoint.Uniform.corollary15' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.corollary15_simple (B : ℝ) :
+  ∃ C,
+    1 ≤ C ∧
+      ∃ c,
+        0 < c ∧
+          ∀ (s : TwoPoint.Sample B),
+            s.μ.real {ω | ∃ i j, i ≠ j ∧ TwoPoint.Paper.singular s ω i = TwoPoint.Paper.singular s ω j} ≤
+              C * Real.exp (-c * s.N)
+'TwoPoint.Uniform.corollary15_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.corollary16 (B : ℝ) :
+  ∃ c,
+    0 < c ∧
+      ∀ (A : ℝ),
+        0 ≤ A →
+          ∃ C,
+            1 ≤ C ∧
+              ∀ (s : TwoPoint.Sample B) (b D ε : ℝ),
+                |b| ≤ A →
+                  0 ≤ ε →
+                    s.μ.real
+                        {ω |
+                          ∃ i j,
+                            i ≠ j ∧
+                              |TwoPoint.Paper.eigen s ω i + b * TwoPoint.Paper.eigen s ω j - D| ≤ ε * s.N ^ (-3 / 2)} ≤
+                      C * ε + C * Real.exp (-c * s.N)
+'TwoPoint.Uniform.corollary16' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.lemma23 (B K l d : ℝ) (hk : 1 ≤ K) (hl : 0 < l) :
+  ∃ β C c,
+    0 < β ∧
+      1 ≤ C ∧
+        0 < c ∧
+          ∀ᶠ (N : ℝ) in Filter.atTop,
+            ∀ (m : TwoPoint.Sample B),
+              m.N + 1 = N →
+                ∃ E, m.μ.real E ≤ C * TwoPoint.err c N ∧ ∀ W ∉ E, TwoPoint.Uniform.SchurEstimates m W N K l d β C c
+'TwoPoint.Uniform.lemma23' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.SchurEstimates {B : ℝ} (m : TwoPoint.Sample B) (W : m.Ω) (N K l d β C c : ℝ) : Prop
+def TwoPoint.Uniform.SchurEstimates : {B : ℝ} → (m : TwoPoint.Sample B) → m.Ω → ℝ → ℝ → ℝ → ℝ → ℝ → ℝ → ℝ → Prop :=
+fun {B} m W N K l d β C c =>
+  ∀ (α : ℝ),
+    0 < α →
+      α ≤ β →
+        ∀ (t : ℝ),
+          TwoPoint.err (4 * α) N ≤ t →
+            ∀ (x : ℝ),
+              |x| ≤ K * N →
+                TwoPoint.Uniform.away m W N x (TwoPoint.err α N) →
+                  (∀ (u : ℝ),
+                      (m.law.cols m.n).real (TwoPoint.Uniform.lineRegion m W N x l d t u) ≤
+                        C * (TwoPoint.Uniform.oneStar m N x W ^ 10 * t + TwoPoint.err c N)) ∧
+                    ∀ (y : ℝ),
+                      |y| ≤ K * N →
+                        TwoPoint.Uniform.away m W N y (TwoPoint.err α N) →
+                          ∀ (u v : ℝ),
+                            (m.law.cols m.n).real (TwoPoint.Uniform.pairRegion m W N x y l d t u v) ≤
+                              C * (TwoPoint.Uniform.kStar m N x y W ^ 20 * t ^ 2 + TwoPoint.err c N)
+TwoPoint.Uniform.Q_spectral {B : ℝ} (m : TwoPoint.Sample B) (W : m.Ω) (N x : ℝ) (X : TwoPoint.Col m.n) :
+  TwoPoint.Uniform.Q m W N x X = ∑ i, TwoPoint.Uniform.coeff m W N x i * TwoPoint.Uniform.Fresnel.coord m W X i ^ 2
+'TwoPoint.Uniform.Q_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.D_spectral {B : ℝ} (m : TwoPoint.Sample B) (W : m.Ω) (N x y : ℝ) (X : TwoPoint.Col m.n) (a b : ℝ) :
+  ‖a • (TwoPoint.Uniform.inverseAt m W N x) (TwoPoint.column X) +
+          b • (TwoPoint.Uniform.inverseAt m W N y) (TwoPoint.column X)‖ ^
+      2 =
+    ∑ i,
+      (a * TwoPoint.Uniform.coeff m W N x i + b * TwoPoint.Uniform.coeff m W N y i) ^ 2 *
+        TwoPoint.Uniform.Fresnel.coord m W X i ^ 2
+'TwoPoint.Uniform.D_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.kStar_spectral {B h N x y : ℝ} {m : TwoPoint.Sample B} {W : m.Ω} (hh : 0 < h)
+  (hx : TwoPoint.Uniform.away m W N x h) (hy : TwoPoint.Uniform.away m W N y h) :
+  TwoPoint.Uniform.kStar m N x y W =
+    2 + ∑ i, min 1 (TwoPoint.Uniform.coeff m W N x i ^ 2 + TwoPoint.Uniform.coeff m W N y i ^ 2)
+'TwoPoint.Uniform.kStar_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.oneStar_moment (B : ℝ) {p : ℝ} (hp : 0 < p) :
+  ∃ L,
+    1 ≤ L ∧
+      ∀ (s : TwoPoint.Sample B) (N x : ℝ),
+        s.N ≤ N →
+          MeasureTheory.Integrable (fun ω => TwoPoint.Uniform.oneStar s N x ω ^ p) s.μ ∧
+            ∫ (ω : s.Ω), TwoPoint.Uniform.oneStar s N x ω ^ p ∂s.μ ≤ L
+'TwoPoint.Uniform.oneStar_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.Line.lemma41.{u_1} {ι : Type u_1} [DecidableEq ι] (I : Finset ι) (f a : ι → ℝ) (m : ℕ) {V l P : ℝ}
+  (hv : 0 ≤ V) (hl : 0 < l) (hp : 0 < P) (h : ∀ i ∈ I, |a i| ≤ P) :
+  MeasureTheory.volume (TwoPoint.Uniform.Line.exceptional I f a m V l) ≤ ENNReal.ofReal (2 * (V * P / √l))
+'TwoPoint.Uniform.Line.lemma41' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.Fresnel.lemma31_lists (B : ℝ) (q : ℕ) :
+  ∃ C a,
+    1 ≤ C ∧
+      0 < a ∧
+        ∃ E,
+          (∀ (m : TwoPoint.Sample B), m.μ.real (E m) ≤ C * TwoPoint.err a m.N) ∧
+            ∀ (s : ℝ),
+              1 ≤ s →
+                ∃ D d,
+                  0 < D ∧ 0 < d ∧ ∀ (m : TwoPoint.Sample B), ∀ W ∉ E m, TwoPoint.Uniform.Fresnel.ListTests m W q s D d
+'TwoPoint.Uniform.Fresnel.lemma31_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.Fresnel.equation34 (B : ℝ) (q : ℕ) :
+  ∃ C a,
+    1 ≤ C ∧
+      0 < a ∧
+        ∃ E,
+          (∀ (m : TwoPoint.Sample B), m.μ.real (E m) ≤ C * TwoPoint.err a m.N) ∧
+            ∀ (d : ℝ),
+              0 < d →
+                ∃ D r,
+                  0 < D ∧
+                    0 < r ∧
+                      ∀ (m : TwoPoint.Sample B),
+                        ∀ W ∉ E m,
+                          ∀ (A : Finset (Fin m.n)),
+                            A.card ≤ q →
+                              ∀ (w : Fin m.n → ℝ),
+                                ∫ (z : (Fin m.n → ℝ) × (Fin m.n → ℝ)),
+                                    TwoPoint.Uniform.Fresnel.sumBell m W A d w z ∂m.law.twins m.n ≤
+                                  D * (∏ i ∈ A, (1 + |w i|)⁻¹ + TwoPoint.err r m.N)
+'TwoPoint.Uniform.Fresnel.equation34' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.Signs.triple_probability (d : ℕ) :
+  (TwoPoint.Uniform.Signs.sample d).μ.real (TwoPoint.Uniform.Signs.equalRows (TwoPoint.Uniform.Signs.sample d)) =
+    2 / 2 ^ (2 * (d + 3))
+'TwoPoint.Uniform.Signs.triple_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.Signs.three_null {B : ℝ} {s : TwoPoint.Sample B} {ω : s.Ω} (h : ω ∈ TwoPoint.Uniform.Signs.equalRows s)
+  (hn : 3 ≤ s.n) : ∃ i j, i ≠ j ∧ s.ev ω i = 0 ∧ s.ev ω j = 0
+'TwoPoint.Uniform.Signs.three_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.Signs.bernoulli_obstruction (d : ℕ) :
+  (TwoPoint.Uniform.Signs.sample d).μ.real (TwoPoint.Uniform.Signs.equalRows (TwoPoint.Uniform.Signs.sample d)) =
+      2 / 2 ^ (2 * (d + 3)) ∧
+    2 / 2 ^ (2 * (d + 3)) ≤ (TwoPoint.Uniform.Signs.sample d).μ.real (TwoPoint.Uniform.Signs.sample d).repeated
+'TwoPoint.Uniform.Signs.bernoulli_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.transfer_factorial.{u_1} {B : ℝ} {s : TwoPoint.Sample B} {Ω : Type u_1} [MeasurableSpace Ω]
+  {P : MeasureTheory.Measure Ω} {X : s.Upper → Ω → ℝ} (hX : ProbabilityTheory.iIndepFun X P)
+  (hl : ∀ (i : s.Upper), ProbabilityTheory.HasLaw (X i) s.law.μ P) :
+  (∀ (U : Set ℝ),
+      MeasurableSet U →
+        TwoPoint.Uniform.mass P (fun i => TwoPoint.Uniform.levels s i ∘ TwoPoint.Paper.draw X) U =
+          TwoPoint.Uniform.α₁ s U) ∧
+    ∀ (U : Set (ℝ × ℝ)),
+      MeasurableSet U →
+        TwoPoint.Uniform.mass P (fun i => TwoPoint.Uniform.orderedPair s i ∘ TwoPoint.Paper.draw X) U =
+          TwoPoint.Uniform.α₂ s U
+'TwoPoint.Uniform.transfer_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.transfer_distinctHit.{u_1} {B : ℝ} {s : TwoPoint.Sample B} {Ω : Type u_1} [MeasurableSpace Ω]
+  {P : MeasureTheory.Measure Ω} {X : s.Upper → Ω → ℝ} (hX : ProbabilityTheory.iIndepFun X P)
+  (hl : ∀ (i : s.Upper), ProbabilityTheory.HasLaw (X i) s.law.μ P) (x y t u : ℝ) :
+  P.real (TwoPoint.Paper.draw X ⁻¹' TwoPoint.Uniform.distinctHit s x y t u) =
+    s.μ.real (TwoPoint.Uniform.distinctHit s x y t u)
+'TwoPoint.Uniform.transfer_distinctHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.transfer_affine.{u_1} {B : ℝ} {s : TwoPoint.Sample B} {Ω : Type u_1} [MeasurableSpace Ω]
+  {P : MeasureTheory.Measure Ω} {X : s.Upper → Ω → ℝ} (hX : ProbabilityTheory.iIndepFun X P)
+  (hl : ∀ (i : s.Upper), ProbabilityTheory.HasLaw (X i) s.law.μ P) (b D ε : ℝ) :
+  P.real (TwoPoint.Paper.draw X ⁻¹' TwoPoint.Uniform.affineEvent s b D ε) =
+    s.μ.real (TwoPoint.Uniform.affineEvent s b D ε)
+'TwoPoint.Uniform.transfer_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.count_event {B : ℝ} (s : TwoPoint.Sample B) (ω : s.Ω) (a t : ℝ) :
+  1 ≤ TwoPoint.Uniform.intervalCount s ω a t ↔ TwoPoint.Paper.d s ω a ≤ t
+'TwoPoint.Uniform.count_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPoint.Uniform.coincident {B : ℝ} (s : TwoPoint.Sample B) (ω : s.Ω) (a t : ℝ) :
+  ω ∈ TwoPoint.Uniform.distinctHit s (√s.N * a) (√s.N * a) t t ↔ 2 ≤ TwoPoint.Uniform.intervalCount s ω a t
+'TwoPoint.Uniform.coincident' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure TwoPoint.Uniform.Statements (B : ℝ) : Prop
+number of parameters: 1
+fields:
+  TwoPoint.Uniform.Statements.one : ∃ C c,
+      1 ≤ C ∧
+        0 < c ∧
+          ∀ (s : TwoPoint.Sample B) (a t : ℝ),
+            0 ≤ t →
+              s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t} ≤ ∫ (ω : s.Ω), ↑(TwoPoint.Uniform.intervalCount s ω a t) ∂s.μ ∧
+                ∫ (ω : s.Ω), ↑(TwoPoint.Uniform.intervalCount s ω a t) ∂s.μ ≤ C * t + C * Real.exp (-c * s.N)
+  TwoPoint.Uniform.Statements.two : ∃ C c,
+      1 ≤ C ∧
+        0 < c ∧
+          ∀ (s : TwoPoint.Sample B) (a b t u : ℝ),
+            0 ≤ t →
+              0 ≤ u →
+                s.μ.real
+                      {ω |
+                        ∃ i j,
+                          i ≠ j ∧
+                            TwoPoint.Paper.eigen s ω i ∈ TwoPoint.Uniform.interval s a t ∧
+                              TwoPoint.Paper.eigen s ω j ∈ TwoPoint.Uniform.interval s b u} ≤
+                    C * t * u + C * Real.exp (-c * s.N) ∧
+                  s.μ.real
+                        {ω | 1 ≤ TwoPoint.Uniform.intervalCount s ω a t ∧ 1 ≤ TwoPoint.Uniform.intervalCount s ω b u} =
+                      s.μ.real {ω | TwoPoint.Paper.least s ω a ≤ t / √s.N ∧ TwoPoint.Paper.least s ω b ≤ u / √s.N} ∧
+                    s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t ∧ TwoPoint.Paper.d s ω b ≤ u} ≤
+                        C *
+                            (t * u +
+                              √s.N *
+                                MeasureTheory.volume.real
+                                  (TwoPoint.Uniform.interval s a t ∩ TwoPoint.Uniform.interval s b u)) +
+                          C * Real.exp (-c * s.N) ∧
+                      (a ≠ b →
+                        s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t ∧ TwoPoint.Paper.d s ω b ≤ u} ≤
+                          C * (min 1 (√s.N * |a - b|))⁻¹ * t * u + C * Real.exp (-c * s.N))
+  TwoPoint.Uniform.Statements.separated : ∃ C c,
+      1 ≤ C ∧
+        0 < c ∧
+          ∀ (s : TwoPoint.Sample B) (Δ σ a b t u : ℝ),
+            0 < Δ →
+              0 ≤ σ →
+                σ ≤ 1 →
+                  Δ * s.N ^ (σ - 1 / 2) ≤ |a - b| →
+                    0 ≤ t →
+                      0 ≤ u →
+                        s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t ∧ TwoPoint.Paper.d s ω b ≤ u} ≤
+                          C * max 1 Δ⁻¹ * t * u + C * Real.exp (-c * s.N)
+  TwoPoint.Uniform.Statements.factorial : ∃ C a c,
+      1 ≤ C ∧
+        0 < a ∧
+          0 < c ∧
+            ∀ (s : TwoPoint.Sample B),
+              (∀ (U : Set ℝ),
+                  MeasurableSet U →
+                    ENNReal.ofReal (∫ (ω : s.Ω), TwoPoint.Uniform.count (TwoPoint.Uniform.levels s) U ω ∂s.μ) ≤
+                      ENNReal.ofReal C * MeasureTheory.volume (Metric.cthickening (TwoPoint.err a s.N) U) +
+                        ENNReal.ofReal (C * TwoPoint.err c s.N)) ∧
+                ∀ (U : Set (ℝ × ℝ)),
+                  MeasurableSet U →
+                    ENNReal.ofReal (∫ (ω : s.Ω), TwoPoint.Uniform.count (TwoPoint.Uniform.orderedPair s) U ω ∂s.μ) ≤
+                      ENNReal.ofReal C * MeasureTheory.volume (Metric.cthickening (TwoPoint.err a s.N) U) +
+                        ENNReal.ofReal (C * TwoPoint.err c s.N)
+  TwoPoint.Uniform.Statements.gap : ∃ C c,
+      1 ≤ C ∧
+        0 < c ∧
+          ∀ (s : TwoPoint.Sample B) (ε : ℝ),
+            0 ≤ ε →
+              s.μ.real {ω | TwoPoint.Paper.gapMin s ω Set.univ ≤ ↑(ε * s.N ^ (-3 / 2))} ≤
+                C * ε + C * Real.exp (-c * s.N)
+  TwoPoint.Uniform.Statements.simple : ∃ C,
+      1 ≤ C ∧
+        ∃ c,
+          0 < c ∧
+            ∀ (s : TwoPoint.Sample B),
+              s.μ.real {ω | ∃ i j, i ≠ j ∧ TwoPoint.Paper.singular s ω i = TwoPoint.Paper.singular s ω j} ≤
+                C * Real.exp (-c * s.N)
+  TwoPoint.Uniform.Statements.affine : ∃ c,
+      0 < c ∧
+        ∀ (A : ℝ),
+          0 ≤ A →
+            ∃ C,
+              1 ≤ C ∧
+                ∀ (s : TwoPoint.Sample B) (b D ε : ℝ),
+                  |b| ≤ A →
+                    0 ≤ ε →
+                      s.μ.real
+                          {ω |
+                            ∃ i j,
+                              i ≠ j ∧
+                                |TwoPoint.Paper.eigen s ω i + b * TwoPoint.Paper.eigen s ω j - D| ≤
+                                  ε * s.N ^ (-3 / 2)} ≤
+                        C * ε + C * Real.exp (-c * s.N)
+  TwoPoint.Uniform.Statements.lower : ∃ t₀ c,
+      0 < t₀ ∧
+        0 < c ∧
+          ∀ (s : TwoPoint.Sample B) (t : ℝ),
+            1 / s.N ≤ t →
+              t ≤ t₀ →
+                (∃ a, |a| ≤ √s.N ∧ c * t ≤ s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t}) ∧
+                  (∃ a b,
+                      |a| ≤ √s.N ∧
+                        |b| ≤ √s.N ∧
+                          1 / √s.N ≤ |a - b| ∧
+                            c * t ^ 2 ≤ s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t ∧ TwoPoint.Paper.d s ω b ≤ t}) ∧
+                    ∃ a b,
+                      |a| ≤ √s.N ∧
+                        |b| ≤ √s.N ∧
+                          |a - b| = t / √s.N ∧
+                            c * t ≤ s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t ∧ TwoPoint.Paper.d s ω b ≤ t}
+constructor:
+  TwoPoint.Uniform.Statements.mk {B : ℝ}
+    (one :
+      ∃ C c,
+        1 ≤ C ∧
+          0 < c ∧
+            ∀ (s : TwoPoint.Sample B) (a t : ℝ),
+              0 ≤ t →
+                s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t} ≤
+                    ∫ (ω : s.Ω), ↑(TwoPoint.Uniform.intervalCount s ω a t) ∂s.μ ∧
+                  ∫ (ω : s.Ω), ↑(TwoPoint.Uniform.intervalCount s ω a t) ∂s.μ ≤ C * t + C * Real.exp (-c * s.N))
+    (two :
+      ∃ C c,
+        1 ≤ C ∧
+          0 < c ∧
+            ∀ (s : TwoPoint.Sample B) (a b t u : ℝ),
+              0 ≤ t →
+                0 ≤ u →
+                  s.μ.real
+                        {ω |
+                          ∃ i j,
+                            i ≠ j ∧
+                              TwoPoint.Paper.eigen s ω i ∈ TwoPoint.Uniform.interval s a t ∧
+                                TwoPoint.Paper.eigen s ω j ∈ TwoPoint.Uniform.interval s b u} ≤
+                      C * t * u + C * Real.exp (-c * s.N) ∧
+                    s.μ.real
+                          {ω |
+                            1 ≤ TwoPoint.Uniform.intervalCount s ω a t ∧ 1 ≤ TwoPoint.Uniform.intervalCount s ω b u} =
+                        s.μ.real {ω | TwoPoint.Paper.least s ω a ≤ t / √s.N ∧ TwoPoint.Paper.least s ω b ≤ u / √s.N} ∧
+                      s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t ∧ TwoPoint.Paper.d s ω b ≤ u} ≤
+                          C *
+                              (t * u +
+                                √s.N *
+                                  MeasureTheory.volume.real
+                                    (TwoPoint.Uniform.interval s a t ∩ TwoPoint.Uniform.interval s b u)) +
+                            C * Real.exp (-c * s.N) ∧
+                        (a ≠ b →
+                          s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t ∧ TwoPoint.Paper.d s ω b ≤ u} ≤
+                            C * (min 1 (√s.N * |a - b|))⁻¹ * t * u + C * Real.exp (-c * s.N)))
+    (separated :
+      ∃ C c,
+        1 ≤ C ∧
+          0 < c ∧
+            ∀ (s : TwoPoint.Sample B) (Δ σ a b t u : ℝ),
+              0 < Δ →
+                0 ≤ σ →
+                  σ ≤ 1 →
+                    Δ * s.N ^ (σ - 1 / 2) ≤ |a - b| →
+                      0 ≤ t →
+                        0 ≤ u →
+                          s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t ∧ TwoPoint.Paper.d s ω b ≤ u} ≤
+                            C * max 1 Δ⁻¹ * t * u + C * Real.exp (-c * s.N))
+    (factorial :
+      ∃ C a c,
+        1 ≤ C ∧
+          0 < a ∧
+            0 < c ∧
+              ∀ (s : TwoPoint.Sample B),
+                (∀ (U : Set ℝ),
+                    MeasurableSet U →
+                      ENNReal.ofReal (∫ (ω : s.Ω), TwoPoint.Uniform.count (TwoPoint.Uniform.levels s) U ω ∂s.μ) ≤
+                        ENNReal.ofReal C * MeasureTheory.volume (Metric.cthickening (TwoPoint.err a s.N) U) +
+                          ENNReal.ofReal (C * TwoPoint.err c s.N)) ∧
+                  ∀ (U : Set (ℝ × ℝ)),
+                    MeasurableSet U →
+                      ENNReal.ofReal (∫ (ω : s.Ω), TwoPoint.Uniform.count (TwoPoint.Uniform.orderedPair s) U ω ∂s.μ) ≤
+                        ENNReal.ofReal C * MeasureTheory.volume (Metric.cthickening (TwoPoint.err a s.N) U) +
+                          ENNReal.ofReal (C * TwoPoint.err c s.N))
+    (gap :
+      ∃ C c,
+        1 ≤ C ∧
+          0 < c ∧
+            ∀ (s : TwoPoint.Sample B) (ε : ℝ),
+              0 ≤ ε →
+                s.μ.real {ω | TwoPoint.Paper.gapMin s ω Set.univ ≤ ↑(ε * s.N ^ (-3 / 2))} ≤
+                  C * ε + C * Real.exp (-c * s.N))
+    (simple :
+      ∃ C,
+        1 ≤ C ∧
+          ∃ c,
+            0 < c ∧
+              ∀ (s : TwoPoint.Sample B),
+                s.μ.real {ω | ∃ i j, i ≠ j ∧ TwoPoint.Paper.singular s ω i = TwoPoint.Paper.singular s ω j} ≤
+                  C * Real.exp (-c * s.N))
+    (affine :
+      ∃ c,
+        0 < c ∧
+          ∀ (A : ℝ),
+            0 ≤ A →
+              ∃ C,
+                1 ≤ C ∧
+                  ∀ (s : TwoPoint.Sample B) (b D ε : ℝ),
+                    |b| ≤ A →
+                      0 ≤ ε →
+                        s.μ.real
+                            {ω |
+                              ∃ i j,
+                                i ≠ j ∧
+                                  |TwoPoint.Paper.eigen s ω i + b * TwoPoint.Paper.eigen s ω j - D| ≤
+                                    ε * s.N ^ (-3 / 2)} ≤
+                          C * ε + C * Real.exp (-c * s.N))
+    (lower :
+      ∃ t₀ c,
+        0 < t₀ ∧
+          0 < c ∧
+            ∀ (s : TwoPoint.Sample B) (t : ℝ),
+              1 / s.N ≤ t →
+                t ≤ t₀ →
+                  (∃ a, |a| ≤ √s.N ∧ c * t ≤ s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t}) ∧
+                    (∃ a b,
+                        |a| ≤ √s.N ∧
+                          |b| ≤ √s.N ∧
+                            1 / √s.N ≤ |a - b| ∧
+                              c * t ^ 2 ≤ s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t ∧ TwoPoint.Paper.d s ω b ≤ t}) ∧
+                      ∃ a b,
+                        |a| ≤ √s.N ∧
+                          |b| ≤ √s.N ∧
+                            |a - b| = t / √s.N ∧
+                              c * t ≤ s.μ.real {ω | TwoPoint.Paper.d s ω a ≤ t ∧ TwoPoint.Paper.d s ω b ≤ t}) :
+    TwoPoint.Uniform.Statements B
+TwoPoint.Uniform.statements (B : ℝ) : TwoPoint.Uniform.Statements B
+'TwoPoint.Uniform.statements' depends on axioms: [propext, Classical.choice, Quot.sound]
+Source SHA-256 4d1259e6e4f0a5daf376c6107627defdf1b22dbac7f2b31dd5b6b59448526d3a
 PASS

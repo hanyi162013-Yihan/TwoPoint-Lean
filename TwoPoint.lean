@@ -47,3 +47,21 @@ import TwoPoint.LocalSemicircle
 import TwoPoint.ProductTail
 import TwoPoint.Bernoulli
 import TwoPoint.DirectSimplicity
+
+import TwoPoint.DyadicSchur
+
+import TwoPoint.Proposition32
+import TwoPoint.Geometry
+
+import TwoPoint.Theorem21
+
+import TwoPoint.JointFamily
+import TwoPoint.Lemma31
+
+import TwoPoint.UniformTheorems
+
+import TwoPoint.SchurCoordinates
+import TwoPoint.LineVolume
+import TwoPoint.EigenvectorBoxes
+import TwoPoint.UniformTransfer
+import TwoPoint.TripleKernel

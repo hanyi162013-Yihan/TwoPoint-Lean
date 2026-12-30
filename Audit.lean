@@ -231,3 +231,116 @@ run_cmd do
             ``TwoPoint.Paper.local_semicircle, ``TwoPoint.bootstrap] do
     if seen.contains d then throwError "Unexpected dependency {d}"
   logInfo "Direct gap and simplicity proofs use Theorem 3.1 and Lemma 2.1. No reference to Lemma 4.1, (4.2) or the bootstrap."
+
+-- Revision of December 30. Print the hypotheses as well as the axioms.
+#check TwoPoint.Uniform.proposition17
+#check TwoPoint.Uniform.bulk_factorial
+#check TwoPoint.Uniform.lemma22
+#check TwoPoint.Uniform.lemma24_count
+#check TwoPoint.Uniform.lemma24_moment
+#check TwoPoint.Uniform.factorial_of_regular
+#check TwoPoint.Uniform.theorem14_of_windows
+#check TwoPoint.Uniform.proposition11_of_windows
+#check TwoPoint.Uniform.theorem12_of_windows
+#check TwoPoint.Uniform.corollary13_of_windows
+#check TwoPoint.Uniform.corollary15_of_windows
+#check TwoPoint.Uniform.corollary16_of_windows
+#print axioms TwoPoint.Uniform.proposition17
+#print axioms TwoPoint.Uniform.lemma24_moment
+#print axioms TwoPoint.Uniform.factorial_of_regular
+#check TwoPoint.Uniform.Plane.lemma41
+#check TwoPoint.Uniform.factorial_of_decay
+#print axioms TwoPoint.Uniform.Plane.lemma41
+#print axioms TwoPoint.Uniform.factorial_of_decay
+#check TwoPoint.Uniform.joint_identity
+#check TwoPoint.Uniform.uniform_joint
+#check TwoPoint.Uniform.proposition32_of_restriction
+#print axioms TwoPoint.Uniform.joint_identity
+#print axioms TwoPoint.Uniform.proposition32_of_restriction
+#check TwoPoint.Uniform.monic_tail
+#check TwoPoint.Uniform.proposition63
+#print axioms TwoPoint.Uniform.monic_tail
+#print axioms TwoPoint.Uniform.proposition63
+#check TwoPoint.Uniform.Many.level_cover
+#check TwoPoint.Uniform.Many.all_estimate
+#check TwoPoint.Uniform.weighted_restriction
+#check TwoPoint.Uniform.theorem21
+#check TwoPoint.Uniform.proposition32
+#print axioms TwoPoint.Uniform.theorem21
+#print axioms TwoPoint.Uniform.proposition32
+#check TwoPoint.Uniform.Fresnel.scalar_kernel
+#check TwoPoint.Uniform.Fresnel.Control.iterate
+#check TwoPoint.Uniform.Fresnel.family
+#check TwoPoint.Uniform.Fresnel.weighted_control
+#check TwoPoint.Uniform.Fresnel.lemma31
+#print axioms TwoPoint.Uniform.Fresnel.Control.iterate
+#print axioms TwoPoint.Uniform.Fresnel.family
+#print axioms TwoPoint.Uniform.Fresnel.weighted_control
+#print axioms TwoPoint.Uniform.Fresnel.lemma31
+
+#check TwoPoint.Uniform.Fresnel.collected_bound
+#print axioms TwoPoint.Uniform.Fresnel.collected_bound
+#check TwoPoint.Uniform.Selection.estimate
+#print axioms TwoPoint.Uniform.Selection.estimate
+#check TwoPoint.Uniform.fourier_at
+#print axioms TwoPoint.Uniform.fourier_at
+#check TwoPoint.Uniform.fourier_input
+#print axioms TwoPoint.Uniform.fourier_input
+#check TwoPoint.Uniform.regular_values
+#print axioms TwoPoint.Uniform.regular_values
+#check TwoPoint.Uniform.disjoint_windows
+#print axioms TwoPoint.Uniform.disjoint_windows
+#check TwoPoint.Uniform.factorial_bound
+#print axioms TwoPoint.Uniform.factorial_bound
+#check TwoPoint.Uniform.proposition11
+#print axioms TwoPoint.Uniform.proposition11
+#check TwoPoint.Uniform.theorem12
+#print axioms TwoPoint.Uniform.theorem12
+#check TwoPoint.Uniform.corollary13
+#print axioms TwoPoint.Uniform.corollary13
+#check TwoPoint.Uniform.theorem14
+#print axioms TwoPoint.Uniform.theorem14
+#check TwoPoint.Uniform.corollary15
+#print axioms TwoPoint.Uniform.corollary15
+#check TwoPoint.Uniform.corollary15_simple
+#print axioms TwoPoint.Uniform.corollary15_simple
+#check TwoPoint.Uniform.corollary16
+#print axioms TwoPoint.Uniform.corollary16
+
+#check TwoPoint.Uniform.lemma23
+#print axioms TwoPoint.Uniform.lemma23
+#check TwoPoint.Uniform.SchurEstimates
+#print TwoPoint.Uniform.SchurEstimates
+#check TwoPoint.Uniform.Q_spectral
+#print axioms TwoPoint.Uniform.Q_spectral
+#check TwoPoint.Uniform.D_spectral
+#print axioms TwoPoint.Uniform.D_spectral
+#check TwoPoint.Uniform.kStar_spectral
+#print axioms TwoPoint.Uniform.kStar_spectral
+#check TwoPoint.Uniform.oneStar_moment
+#print axioms TwoPoint.Uniform.oneStar_moment
+#check TwoPoint.Uniform.Line.lemma41
+#print axioms TwoPoint.Uniform.Line.lemma41
+#check TwoPoint.Uniform.Fresnel.lemma31_lists
+#print axioms TwoPoint.Uniform.Fresnel.lemma31_lists
+#check TwoPoint.Uniform.Fresnel.equation34
+#print axioms TwoPoint.Uniform.Fresnel.equation34
+#check TwoPoint.Uniform.Signs.triple_probability
+#print axioms TwoPoint.Uniform.Signs.triple_probability
+#check TwoPoint.Uniform.Signs.three_null
+#print axioms TwoPoint.Uniform.Signs.three_null
+#check TwoPoint.Uniform.Signs.bernoulli_obstruction
+#print axioms TwoPoint.Uniform.Signs.bernoulli_obstruction
+#check TwoPoint.Uniform.transfer_factorial
+#print axioms TwoPoint.Uniform.transfer_factorial
+#check TwoPoint.Uniform.transfer_distinctHit
+#print axioms TwoPoint.Uniform.transfer_distinctHit
+#check TwoPoint.Uniform.transfer_affine
+#print axioms TwoPoint.Uniform.transfer_affine
+#check TwoPoint.Uniform.count_event
+#print axioms TwoPoint.Uniform.count_event
+#check TwoPoint.Uniform.coincident
+#print axioms TwoPoint.Uniform.coincident
+#print TwoPoint.Uniform.Statements
+#check TwoPoint.Uniform.statements
+#print axioms TwoPoint.Uniform.statements

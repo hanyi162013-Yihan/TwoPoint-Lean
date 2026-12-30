@@ -1,6 +1,44 @@
 # Proof status and source map
 
-## Logical dependencies
+## 30 December 2026
+
+[UniformStatements](TwoPoint/UniformStatements.lean) contains the seven statements from §1 and their joint proof. [UniformTheorems](TwoPoint/UniformTheorems.lean) and [Sharpness](TwoPoint/Sharpness.lean) are the individual entry points. The only parameter of `TwoPoint.Uniform.statements` is the moment bound. All inputs used in the proof have been proved in the project or imported from Mathlib.
+
+The verification log checks the full types of the main results and audits the axioms of every local declaration. An axiom audit alone would also allow theorems with extra hypotheses. Read the type of [`Uniform.Statements`](TwoPoint/UniformStatements.lean) to check the final quantifiers.
+
+### Proof dependencies
+
+| Paper | Lean entry points | Scope |
+| --- | --- | --- |
+| §1, (1.2)–(1.5) | [OriginalWindows](TwoPoint/OriginalWindows.lean), [UniformWindows](TwoPoint/UniformWindows.lean), [Overlap](TwoPoint/Overlap.lean) | Closed windows and their counts, including the diagonal correction, endpoint contact, nested intervals and equal centers. |
+| §1, (1.6) | [Factorial](TwoPoint/Factorial.lean), [SingleScale](TwoPoint/SingleScale.lean), [FactorialReduction](TwoPoint/FactorialReduction.lean) | Ordered tuples of distinct labels. The proof removes a thin diagonal strip using the same-sign spacing estimate and averages the remaining windows over translations. Marginalization gives the first factorial measure. |
+| §1, (1.7) and Corollary 1.6 | [AffineArea](TwoPoint/AffineArea.lean), [UniformAffine](TwoPoint/UniformAffine.lean), [GapMinimum](TwoPoint/GapMinimum.lean) | General affine strips, two slopes for the gap, and adjacent singular values with multiplicity. The simplicity field also has the earlier [direct proof](TwoPoint/DirectSimplicity.lean). |
+| §1, sharpness | [Sharpness](TwoPoint/Sharpness.lean), [TripleKernel](TwoPoint/TripleKernel.lean) | Three deterministic-center lower examples and the fair-sign event forcing two zero eigenvalues. |
+| Theorem 2.1 | [Theorem21](TwoPoint/Theorem21.lean), [WeightedRestriction](TwoPoint/WeightedRestriction.lean) | Fixed arbitrary order, prescribed positive weights and coordinate sets, and the small-coordinate bound for eigenvectors. |
+| Lemma 2.2 | [TwoSidedRows](TwoPoint/TwoSidedRows.lean), [SchurRoot](TwoPoint/SchurRoot.lean) | At least half of all coordinates work for the pair. The diagonal and off-diagonal formulas give (2.5) in the physical basis. [SchurFourier](TwoPoint/SchurFourier.lean) identifies the resolvent solution away from poles. |
+| Lemma 2.3 | [Lemma23](TwoPoint/Lemma23.lean), [SchurCoordinates](TwoPoint/SchurCoordinates.lean) | Both dimensions and all radii above the exponential threshold. A shared exceptional set and constants work for all sufficiently small positive exponents. The proof of §1 uses the two-dimensional specialization in [RegularReduction](TwoPoint/RegularReduction.lean). |
+| Lemma 2.4 | [UpperCounts](TwoPoint/UpperCounts.lean), [KernelMoments](TwoPoint/KernelMoments.lean), [SchurCoordinates](TwoPoint/SchurCoordinates.lean) | Exponential count tails and all fixed positive real moments of the truncated sum, including poles. |
+| Lemma 3.1 | [Lemma31](TwoPoint/Lemma31.lean), [EigenvectorBoxes](TwoPoint/EigenvectorBoxes.lean), [ProjectionDamping](TwoPoint/ProjectionDamping.lean) | Translated boxes, real moment orders at least one, arbitrary orthonormal eigenvector lists and the independent sum estimate (3.4). The passage to arbitrary lists uses the previously proved simplicity estimate. |
+| Proposition 3.2 | [JointIdentity](TwoPoint/JointIdentity.lean), [JointDamping](TwoPoint/JointDamping.lean), [WeightedRestriction](TwoPoint/WeightedRestriction.lean), [JointFamily](TwoPoint/JointFamily.lean) | Coordinate swaps and joint control for selected linear directions and the complementary quadratic operator. The frequency parameters include repeated centers. |
+| Lemma 4.1 | [LineVolume](TwoPoint/LineVolume.lean), [DeletionVolume](TwoPoint/DeletionVolume.lean) | The scalar and planar statements allow an arbitrary fixed deletion budget. The planar proof uses Cauchy–Binet and a finite branching argument. |
+| §§4.2–5 | [PoleGram](TwoPoint/PoleGram.lean), [PacketBound](TwoPoint/PacketBound.lean), [CollectedBound](TwoPoint/CollectedBound.lean), [PoleShells](TwoPoint/PoleShells.lean), [LineShells](TwoPoint/LineShells.lean) | Alternative weight, regularization and Fourier estimates described below. These give the conditional estimates used for the revised conclusions. |
+| §6 | [MonicTail](TwoPoint/MonicTail.lean), [KrylovGap](TwoPoint/KrylovGap.lean), [SpanPolynomial](TwoPoint/SpanPolynomial.lean), [Geometry](TwoPoint/Geometry.lean) | Operator norm control, quantitative independence of powers and Proposition 6.3. The proof allows dependent generators by working at the dimension of their span. |
+| §7 | [Rectangular](TwoPoint/Rectangular.lean), [FixedRows](TwoPoint/FixedRows.lean), [FrameComparison](TwoPoint/FrameComparison.lean), [FixedMoment](TwoPoint/FixedMoment.lean), [FixedCover](TwoPoint/FixedCover.lean) | Rectangular estimates, selection of rows, comparison, second moment and covering at each fixed rank. Some results from the older development have different numbers. |
+| §8 | [FixedEquation](TwoPoint/FixedEquation.lean), [FixedLarge](TwoPoint/FixedLarge.lean), [FixedSmall](TwoPoint/FixedSmall.lean), [WeightedRound](TwoPoint/WeightedRound.lean), [WeightedLocal](TwoPoint/WeightedLocal.lean), [AllRanks](TwoPoint/AllRanks.lean) | Covering approximate equations, concentration levels, weighted rounding, small scales and the sum over the actual span dimensions. |
+
+### Differences from the printed arguments
+
+The proof of the conditional bound retains the dependence between projections of the same column. In dimension two the majorant uses the fourth power of twice the Gram determinant and a Gaussian on selected coordinates. In dimension one it uses the eighth power of the scalar Gram entry. Both expand into monomials of degree sixteen with nonnegative coefficients. Real finite differences control polynomial weights. Complex Gaussian transforms handle the oscillatory part.
+
+At most 36 poles are scaled and at most eight further indices are selected by the frequency. For scale $U$ the exceptional volume grows at most like $U^7$ and the main term outside it decays like $U^{-8}$. The factor from the product of pole scales cancels against the Fourier height. This gives a summable geometric series. The exact compactly supported cutoff, the decay exponent of Proposition 4.2 and the integral formula in Lemma 4.3 are not separate claims of this development. [DyadicSchur](TwoPoint/DyadicSchur.lean) records a conditional reduction with the paper's powers. The proved route uses [`fourier_input`](TwoPoint/UniformInput.lean).
+
+For §6 the project uses block resampling and finite differences to estimate a monic polynomial in the matrix applied to a fixed vector. The resulting separation suffices for the geometry of the entire solution span. The isotropic moment convergence in Lemma 6.2 is not asserted separately. The chapter map records the mathematical role of intermediate arguments, including those replaced or combined in Lean. Historical discussion and literature comparisons are outside the formalization.
+
+## 26 December 2026
+
+The remainder of this page preserves the section map of the previous version. All theorem numbers below refer to that version.
+
+### Logical dependencies
 
 [Paper.statements](TwoPoint/ArithmeticProof.lean) proves [Statements B](TwoPoint/Original.lean) for each real moment bound B. The probability space, matrix, law, moment conditions and uniform order of quantifiers are in [Model](TwoPoint/Model.lean). [MainTheorems](TwoPoint/MainTheorems.lean) exposes the individual inequalities without requiring the reader to unfold the bundled propositions.
 
@@ -8,7 +46,7 @@ The dependency chain passes through [Paper.from_arithmetic](TwoPoint/FromArithme
 
 The table describes the inputs of each intermediate lemma locally. The final theorems discharge the structural, analytic and arithmetic inputs. Alternatives to the paper include the direct imaginary-part argument in §4, the projection argument in §5, and the proof of Lemma 2.1 in §13.3. The formal development does not claim separate proofs of every auxiliary display or reproduce all numerical constants.
 
-## By section
+### By section
 
 | Paper | Lean files | Content |
 | --- | --- | --- |
